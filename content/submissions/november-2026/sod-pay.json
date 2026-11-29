@@ -1,0 +1,38 @@
+{
+  "slug": "sod-pay",
+  "title": "Sod Pay",
+  "creator": "Anekenonso",
+  "summary": "November 29, 2026: The creator announcement identifies the current app as live on Ootle mainnet. Both official mainnet catalogues and Veil show its matching SodPay template at epoch 39309, with nine exposed functions. The app provides payment links, badge-controlled claims and mutual amount reveal; a fixed requested amount is visible on the link. Cancellation is available only before payment. A funded Ootle wallet and transaction fees are required. The transaction-detail reader failed, so no individual payment or payout was independently established. Creator-reported tests were not rerun. This is an unaudited MVP; the recording is a genuine README walkthrough, not a payment demonstration. No wallet, transaction or third-party code was operated.",
+  "cardSummary": "Create private payment links on Ootle mainnet, with claim badges and optional mutual disclosure of settled amounts.",
+  "cardStatus": "Web app · Mainnet",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/55",
+  "publishedAt": "2026-11-28T19:01:07.604Z",
+  "updatedAt": "2026-11-28T19:01:07.604Z",
+  "sourceContentSha256": "9232e9d875425f3d1044b4dd3788190033e91cf87af92789debad3ea386ff30d",
+  "repoUrl": "https://github.com/Anekenonso/Sod-Pay",
+  "demoUrl": "https://sod-pay.vercel.app",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/Anekenonso/Sod-Pay"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-sod-pay-20261129.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-sod-pay-20261129.png",
+    "capturedAt": "2026-11-29T14:08:04.055Z",
+    "sourceRevision": "README-blob:26b8c7ecc7102ffe07ed356e1bd9697a703c7df8",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [
+    {
+      "url": "https://medium.com/@anekenonso/get-paid-without-broadcasting-the-amount-sod-pay-on-tari-mainnet-bd57653107a3",
+      "platform": "Medium"
+    }
+  ],
+  "resourceIds": [
+    "tari-ootle:component:sod-pay"
+  ]
+}

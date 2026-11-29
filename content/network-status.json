@@ -808,6 +808,19 @@
         "label": "Mainnet / Testnet · Read-only diagnostics",
         "summary": "Compare public Ootle indexer health, readiness and retention windows, then export dated diagnostic observations without connecting a wallet."
       }
+    },
+    {
+      "ref": "tari-ootle:component:sod-pay",
+      "state": "mainnet",
+      "checkedAt": "2026-11-29T14:09:08.502708+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/55",
+      "evidence": "November 29, 2026: The creator announcement identifies the current app as live on Ootle mainnet. Both official mainnet catalogues and Veil show its matching SodPay template at epoch 39309, with nine exposed functions. The app provides payment links, badge-controlled claims and mutual amount reveal; a fixed requested amount is visible on the link. Cancellation is available only before payment. A funded Ootle wallet and transaction fees are required. The transaction-detail reader failed, so no individual payment or payout was independently established. Creator-reported tests were not rerun. This is an unaudited MVP; the recording is a genuine README walkthrough, not a payment demonstration. No wallet, transaction or third-party code was operated.",
+      "mainnetUrl": "https://sod-pay.vercel.app",
+      "deploymentEvidence": {
+        "url": "https://explorer.tari.mw/template/f633483cd1d57317f6d9e104ecb2c5c1a37a8def33abf3784c15207d47fd3855",
+        "observedAt": "2026-11-29T14:09:08.502708+00:00",
+        "detail": "Current Veil and both official mainnet indexers expose SodPay at epoch 39309 with the creator-documented address and binary hash. Current creator announcement explicitly identifies the hosted app as mainnet. No payment transaction was tested."
+      }
     }
   ]
 }
