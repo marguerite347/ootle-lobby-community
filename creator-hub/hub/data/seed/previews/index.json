@@ -380,5 +380,44 @@
       "reviewedAt": "2026-11-29T14:09:08.502708+00:00",
       "scope": "Genuine scrolling README; scripts and downloads disabled. Opening, middle and closing frames reviewed. No runtime test claim."
     }
+  },
+  {
+    "id": "tari-ootle:component:ootlepass",
+    "slug": "ootlepass",
+    "url": "https://meerpasha59-bit.github.io/ootlepass/",
+    "source": "capture",
+    "video": "/previews/community/resource-ootlepass-20261129.mp4",
+    "image": "/previews/community/resource-ootlepass-20261129.png",
+    "caption": "Docs walkthrough",
+    "review": {
+      "reviewedAt": "2026-11-29T14:15:32.655468+00:00",
+      "scope": "Genuine scrolling README; scripts and downloads disabled. Opening, middle and closing frames reviewed. No runtime test claim."
+    }
+  },
+  {
+    "id": "tari-ootle:component:bookbond",
+    "slug": "bookbond",
+    "url": "https://cezo484.github.io/bookbond/",
+    "source": "capture",
+    "video": "/previews/community/resource-bookbond-20261129.mp4",
+    "image": "/previews/community/resource-bookbond-20261129.png",
+    "caption": "Docs walkthrough",
+    "review": {
+      "reviewedAt": "2026-11-29T14:15:32.655468+00:00",
+      "scope": "Genuine scrolling README; scripts and downloads disabled. Opening, middle and closing frames reviewed. No runtime test claim."
+    }
+  },
+  {
+    "id": "tari-ootle:component:celengan",
+    "slug": "celengan",
+    "url": "https://pantrypilot-93325.web.app/celengan-tari/",
+    "source": "capture",
+    "video": "/previews/community/resource-celengan-20261129.mp4",
+    "image": "/previews/community/resource-celengan-20261129.png",
+    "caption": "Docs walkthrough",
+    "review": {
+      "reviewedAt": "2026-11-29T14:15:32.655468+00:00",
+      "scope": "Genuine scrolling README; scripts and downloads disabled. Opening, middle and closing frames reviewed. No runtime test claim."
+    }
   }
 ]

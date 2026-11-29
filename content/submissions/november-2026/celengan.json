@@ -1,0 +1,38 @@
+{
+  "slug": "celengan",
+  "title": "Celengan",
+  "creator": "dzatm",
+  "summary": "November 29, 2026: The hosted browser simulation demonstrates a goal vault whose owner can withdraw only after reaching the goal or deadline; there is no early-withdraw path. It uses simulated funds without connecting a wallet. The creator reports eleven JavaScript engine tests, but the Rust template was not compiled and no deployed Ootle network is established. Prototype XTM terminology is not evidence of a Tari L1 mainnet integration. MIT source and hosted text were reviewed. The linked Reddit short URL was unavailable to the text reader; the public forum remains the original discovery source. The recording is a genuine README walkthrough with scripts and downloads disabled; no repository code, wallet or transaction was operated.",
+  "cardSummary": "Explore savings goals that unlock for their owner when the target amount or deadline is reached, using simulated funds.",
+  "cardStatus": "Browser simulation · Goal or deadline unlock",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/58",
+  "publishedAt": "2026-11-29T13:00:00.368Z",
+  "updatedAt": "2026-11-29T13:00:00.368Z",
+  "sourceContentSha256": "aee596d2fd2fb25716c60b5a030f0aa3eb54f44f702947e437621e55d64cb43d",
+  "repoUrl": "https://github.com/dzatm/celengan-tari",
+  "demoUrl": "https://pantrypilot-93325.web.app/celengan-tari/",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/dzatm/celengan-tari"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-celengan-20261129.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-celengan-20261129.png",
+    "capturedAt": "2026-11-29T14:14:29.507Z",
+    "sourceRevision": "README-blob:3aff60919fcc723f0a58aff3a5d6e50ae33049cd",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [
+    {
+      "url": "https://www.reddit.com/r/tari/s/DoAx6Xono4",
+      "platform": "Reddit"
+    }
+  ],
+  "resourceIds": [
+    "tari-ootle:component:celengan"
+  ]
+}

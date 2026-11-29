@@ -821,6 +821,27 @@
         "observedAt": "2026-11-29T14:09:08.502708+00:00",
         "detail": "Current Veil and both official mainnet indexers expose SodPay at epoch 39309 with the creator-documented address and binary hash. Current creator announcement explicitly identifies the hosted app as mainnet. No payment transaction was tested."
       }
+    },
+    {
+      "ref": "tari-ootle:component:ootlepass",
+      "state": "unconfirmed",
+      "checkedAt": "2026-11-29T14:15:32.655468+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/56",
+      "evidence": "November 29, 2026: The hosted page offers simulation mode without a wallet. The README distinguishes a fixed-price pass purchase and membership NFT Rust MVP from simulated recurring capped pulls, cancellation/refunds, tiers and gated access. It credits earlier Sapient, allowance and Haunted Passport work. Esmeralda integration is described, but no deployed testnet or mainnet instance is established. Creator-reported cargo checks are not a full test or deployment result. MIT source and hosted text were reviewed. The recording is a genuine README walkthrough with scripts and downloads disabled; no repository code, wallet or transaction was operated."
+    },
+    {
+      "ref": "tari-ootle:component:bookbond",
+      "state": "unconfirmed",
+      "checkedAt": "2026-11-29T14:15:32.655468+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/57",
+      "evidence": "November 29, 2026: The creator announcement and README describe a walletless simulation of book lending with exact bonds, epoch deadlines, capped late/damage fees and an overdue replacement window. The Rust template has creator-reported engine tests and a WASM build, but the creator explicitly says it has not been published to Esmeralda or mainnet. Those tests were not rerun. MIT source and hosted text were reviewed. The recording is a genuine README walkthrough with scripts and downloads disabled; no repository code, wallet or transaction was operated."
+    },
+    {
+      "ref": "tari-ootle:component:celengan",
+      "state": "unconfirmed",
+      "checkedAt": "2026-11-29T14:15:32.655468+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/58",
+      "evidence": "November 29, 2026: The hosted browser simulation demonstrates a goal vault whose owner can withdraw only after reaching the goal or deadline; there is no early-withdraw path. It uses simulated funds without connecting a wallet. The creator reports eleven JavaScript engine tests, but the Rust template was not compiled and no deployed Ootle network is established. Prototype XTM terminology is not evidence of a Tari L1 mainnet integration. MIT source and hosted text were reviewed. The linked Reddit short URL was unavailable to the text reader; the public forum remains the original discovery source. The recording is a genuine README walkthrough with scripts and downloads disabled; no repository code, wallet or transaction was operated."
     }
   ]
 }
