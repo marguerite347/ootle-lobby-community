@@ -7069,6 +7069,57 @@
       "demoUrl": "https://luxedigitalnest.github.io/ldn-ootle-indexer-check/",
       "repoUrl": "https://github.com/luxedigitalnest/ldn-ootle-indexer-check",
       "sourceContentSha256": "92936047fdff6e67aaa0fe5f6db3a6f0f3d2253a44db83e78cb97dcf23181977"
+    },
+    {
+      "id": "tari-ootle:component:sod-pay",
+      "key": "sod-pay",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "Sod Pay",
+      "summary": "November 29, 2026: The creator announcement identifies the current app as live on Ootle mainnet. Both official mainnet catalogues and Veil show its matching SodPay template at epoch 39309, with nine exposed functions. The app provides payment links, badge-controlled claims and mutual amount reveal; a fixed requested amount is visible on the link. Cancellation is available only before payment. A funded Ootle wallet and transaction fees are required. The transaction-detail reader failed, so no individual payment or payout was independently established. Creator-reported tests were not rerun. This is an unaudited MVP; the recording is a genuine README walkthrough, not a payment demonstration. No wallet, transaction or third-party code was operated.",
+      "status": "Web app · Mainnet",
+      "cardStatus": "Web app · Mainnet",
+      "cardSummary": "Create private payment links on Ootle mainnet, with claim badges and optional mutual disclosure of settled amounts.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/55",
+      "repoUrl": "https://github.com/Anekenonso/Sod-Pay",
+      "docsUrl": "https://github.com/Anekenonso/Sod-Pay#readme",
+      "demoUrl": "https://sod-pay.vercel.app",
+      "creator": {
+        "name": "Anekenonso",
+        "url": "https://github.com/Anekenonso"
+      },
+      "license": "MIT",
+      "network": "Ootle mainnet",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:26b8c7ecc7102ffe07ed356e1bd9697a703c7df8",
+      "sourceUpdatedAt": "2026-11-28T19:01:07.604Z",
+      "lastAttemptAt": "2026-11-29T14:09:08.502708+00:00",
+      "lastCheckedAt": "2026-11-29T14:09:08.502708+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "sod-pay"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/55",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        },
+        {
+          "url": "https://medium.com/@anekenonso/get-paid-without-broadcasting-the-amount-sod-pay-on-tari-mainnet-bd57653107a3",
+          "platform": "Medium",
+          "context": "Creator announcement linked from the original submission"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-sod-pay-20261129.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-sod-pay-20261129.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "864c2cc5e3c5ca492ab0773173cf4922dd3490d446999da8cde96c8323a346c1"
     }
   ],
   "opportunities": [

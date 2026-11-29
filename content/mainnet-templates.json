@@ -1,6 +1,6 @@
 {
   "network": "mainnet",
-  "checkedAt": "2026-11-28T14:14:10.012Z",
+  "checkedAt": "2026-11-29T14:01:15.223Z",
   "sources": [
     "https://indexer-a.ootle.tari.com/templates/catalogue?limit=100",
     "https://indexer-b.ootle.tari.com/templates/catalogue?limit=100"
@@ -499,7 +499,7 @@
       "kind": "community",
       "binaryHash": "4d473e3185f0a0c26ed2140d9e17f90125a9faecb86f61efaeb68861ca8b78f7",
       "authorPublicKey": "4454f2a979f22020504bb6a87daaec470c6351b796c9f04d6d95a84ea8f40736",
-      "project": "Community template"
+      "project": "Sod Pay"
     },
     {
       "name": "ClaimPolicyV2",

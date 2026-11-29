@@ -367,5 +367,18 @@
       "reviewedAt": "2026-11-28T14:18:48.866136+00:00",
       "scope": "Genuine scrolling current README; opening, middle and closing frames inspected. Scripts and downloads disabled; no app execution."
     }
+  },
+  {
+    "id": "tari-ootle:component:sod-pay",
+    "slug": "sod-pay",
+    "url": "https://sod-pay.vercel.app",
+    "source": "capture",
+    "video": "/previews/community/resource-sod-pay-20261129.mp4",
+    "image": "/previews/community/resource-sod-pay-20261129.png",
+    "caption": "Docs walkthrough",
+    "review": {
+      "reviewedAt": "2026-11-29T14:09:08.502708+00:00",
+      "scope": "Genuine scrolling README; scripts and downloads disabled. Opening, middle and closing frames reviewed. No runtime test claim."
+    }
   }
 ]
