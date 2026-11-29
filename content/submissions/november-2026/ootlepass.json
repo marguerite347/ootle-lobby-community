@@ -1,0 +1,33 @@
+{
+  "slug": "ootlepass",
+  "title": "OotlePass",
+  "creator": "pashameer",
+  "summary": "November 29, 2026: The hosted page offers simulation mode without a wallet. The README distinguishes a fixed-price pass purchase and membership NFT Rust MVP from simulated recurring capped pulls, cancellation/refunds, tiers and gated access. It credits earlier Sapient, allowance and Haunted Passport work. Esmeralda integration is described, but no deployed testnet or mainnet instance is established. Creator-reported cargo checks are not a full test or deployment result. MIT source and hosted text were reviewed. The recording is a genuine README walkthrough with scripts and downloads disabled; no repository code, wallet or transaction was operated.",
+  "cardSummary": "Explore private membership passes, renewal limits and gated access through a walletless browser simulation and Rust prototype.",
+  "cardStatus": "Browser simulation",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/56",
+  "publishedAt": "2026-11-29T05:36:43.654Z",
+  "updatedAt": "2026-11-29T05:36:43.654Z",
+  "sourceContentSha256": "d2545f1656612dc57a0b6942fcfddf6fd3d4db8fd750c6d4ce014af28241ee25",
+  "repoUrl": "https://github.com/meerpasha59-bit/ootlepass",
+  "demoUrl": "https://meerpasha59-bit.github.io/ootlepass/",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/meerpasha59-bit/ootlepass"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-ootlepass-20261129.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-ootlepass-20261129.png",
+    "capturedAt": "2026-11-29T14:15:05.471Z",
+    "sourceRevision": "README-blob:b1bfef29fe2f813f095d4ebd05e7e52c803d84fd",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [],
+  "resourceIds": [
+    "tari-ootle:component:ootlepass"
+  ]
+}
