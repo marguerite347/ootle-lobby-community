@@ -849,6 +849,13 @@
       "checkedAt": "2026-11-30T14:14:51.309012+00:00",
       "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/60",
       "evidence": "November 30, 2026: The current demo uses simulated amounts and local browser state. The Rust template stores a SHA-256 code hash; anyone holding the code can redeem once, and only the creator can reclaim after expiry. Cards without an expiry cannot be reclaimed. The creator reports engine tests, but publication is explicitly pending a funded Esmeralda account; neither testnet nor mainnet deployment is established. MIT source, original creator submission and server-extracted hosted text were reviewed. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated."
+    },
+    {
+      "ref": "tari-ootle:component:ootle-milestone-escrow",
+      "state": "unconfirmed",
+      "checkedAt": "2026-11-30T14:24:19.028803+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/63",
+      "evidence": "November 30, 2026: The creator explicitly states that the template is not published to Esmeralda or mainnet. The browser demo simulates one to eight milestones, exact funding, buyer approval, arbiter splits and refunds for undelivered expired work. Delivered work is never automatically refunded. Amounts are public; a disputed milestone can remain locked if the arbiter never rules. Creator-reported engine and simulation tests were not rerun. MIT source, original creator submission and server-extracted hosted text were reviewed. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated."
     }
   ]
 }
