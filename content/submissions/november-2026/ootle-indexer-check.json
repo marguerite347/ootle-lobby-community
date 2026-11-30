@@ -1,0 +1,42 @@
+{
+  "slug": "ootle-indexer-check",
+  "title": "Ootle Indexer Check",
+  "creator": "luxedigitalnest",
+  "summary": "November 30, 2026: The current hosted site and README describe read-only health, readiness and retention diagnostics for Ootle mainnet and Esmeralda. Captured samples are distinct from live observations. Indexer agreement is not independent consensus, proof of settlement or a guarantee that historical records remain available. Creator-reported tests and live endpoint checks were not rerun. No wallet or transaction is required. MIT source, original creator submission and server-extracted hosted text were reviewed. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+  "cardSummary": "Compare public Ootle indexer health, epochs and retention settings, then export dated diagnostics without connecting a wallet.",
+  "cardStatus": "Web tool · Mainnet and Testnet",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/59",
+  "publishedAt": "2026-11-30T00:06:23.096Z",
+  "updatedAt": "2026-11-30T00:06:23.096Z",
+  "sourceContentSha256": "0192ad6492c75402ed5ce2d69b43856d8eb4ae5c7b53176c6dc2eeaf5e48450f",
+  "repoUrl": "https://github.com/luxedigitalnest/ldn-ootle-indexer-check",
+  "demoUrl": "https://luxedigitalnest.github.io/ldn-ootle-indexer-check/",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/luxedigitalnest/ldn-ootle-indexer-check"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-ootle-indexer-check-20261127.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-ootle-indexer-check-20261127.png",
+    "capturedAt": "2026-11-27T18:46:10.374Z",
+    "sourceRevision": "f08e464a378dee34f4e661a282af94ac6267fce9",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [
+    {
+      "url": "https://www.youtube.com/post/Ugkx41W7XrK6BuyXXoK9iXUs_zNGIWQrS7r-",
+      "platform": "YouTube"
+    },
+    {
+      "url": "https://www.reddit.com/r/tari/comments/1y615sr/november_mvp_ootle_indexer_check_free_readonly/",
+      "platform": "Reddit"
+    }
+  ],
+  "resourceIds": [
+    "tari-ootle:component:ootle-indexer-check"
+  ]
+}

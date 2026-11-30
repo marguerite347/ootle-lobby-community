@@ -343,19 +343,6 @@
     }
   },
   {
-    "id": "tari-ootle:component:ootle-indexer-check",
-    "slug": "ootle-indexer-check",
-    "url": "https://luxedigitalnest.github.io/ldn-ootle-indexer-check/",
-    "source": "capture",
-    "video": "/previews/community/resource-ootle-indexer-check-20261127.mp4",
-    "image": "/previews/community/resource-ootle-indexer-check-20261127.png",
-    "caption": "Docs walkthrough",
-    "review": {
-      "reviewedAt": "2026-11-27T18:47:28.826542+00:00",
-      "scope": "Genuine README scrolling capture, opening/middle/closing reviewed; scripts/downloads disabled. No runtime test claim."
-    }
-  },
-  {
     "id": "tari-ootle:component:seance-privacy",
     "slug": "seance-privacy",
     "url": "https://kylne700.github.io/seance/",
@@ -418,6 +405,32 @@
     "review": {
       "reviewedAt": "2026-11-29T14:15:32.655468+00:00",
       "scope": "Genuine scrolling README; scripts and downloads disabled. Opening, middle and closing frames reviewed. No runtime test claim."
+    }
+  },
+  {
+    "id": "tari-ootle:component:ootle-indexer-check",
+    "slug": "ootle-indexer-check",
+    "url": "https://luxedigitalnest.github.io/ldn-ootle-indexer-check/",
+    "source": "capture",
+    "video": "/previews/community/resource-ootle-indexer-check-20261127.mp4",
+    "image": "/previews/community/resource-ootle-indexer-check-20261127.png",
+    "caption": "Docs walkthrough",
+    "review": {
+      "reviewedAt": "2026-11-27T18:47:28.826542+00:00",
+      "scope": "Genuine README scrolling capture, opening/middle/closing reviewed; scripts/downloads disabled. No runtime test claim."
+    }
+  },
+  {
+    "id": "tari-ootle:component:ootlegift",
+    "slug": "ootlegift",
+    "url": "https://5himq.github.io/ootlegift/",
+    "source": "capture",
+    "video": "/previews/community/resource-ootlegift-20261130.mp4",
+    "image": "/previews/community/resource-ootlegift-20261130.png",
+    "caption": "Docs walkthrough",
+    "review": {
+      "reviewedAt": "2026-11-30T14:14:51.309012+00:00",
+      "scope": "Genuine continuous README scroll, scripts and downloads disabled; opening, middle and closing reviewed. No application execution claim."
     }
   }
 ]

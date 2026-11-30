@@ -2,7 +2,7 @@
   "slug": "cappurse",
   "title": "CapPurse",
   "creator": "cappurse_dev / Ali Ghaedi",
-  "summary": "November 22, 2026: A payer funds a vault and grants a helper spending limits, optional expiry and merchant restrictions. Limits do not reserve funds; payment also depends on the available vault balance. Amounts and memos are public and refunds are not provided. The creator explicitly says the template has not been published to Esmeralda or mainnet. Review used original submission text, README, license metadata and extracted public-page text. Creator test results were not rerun. This recording is a continuous README walkthrough with page scripts and downloads disabled; no wallet, funds or third-party code was operated.",
+  "summary": "November 30, 2026: The creator supplied a replacement Bluesky announcement after reporting that the earlier Reddit post was removed. The earlier original source is retained in the discovery history. November 22, 2026: A payer funds a vault and grants a helper spending limits, optional expiry and merchant restrictions. Limits do not reserve funds; payment also depends on the available vault balance. Amounts and memos are public and refunds are not provided. The creator explicitly says the template has not been published to Esmeralda or mainnet. Review used original submission text, README, license metadata and extracted public-page text. Creator test results were not rerun. This recording is a continuous README walkthrough with page scripts and downloads disabled; no wallet, funds or third-party code was operated.",
   "cardSummary": "Explore delegated spending caps, merchant allowlists and revocation through a walletless simulation and Rust vault template.",
   "cardStatus": "Browser simulation · Rust source",
   "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/32",
@@ -30,6 +30,14 @@
     {
       "url": "https://www.reddit.com/r/tari/comments/1y0bs1m/cappurse_a_spendcapped_allowance_vault_on_tari/",
       "platform": "Creator-linked source"
+    },
+    {
+      "url": "https://bsky.app/profile/cappurse.bsky.social/post/3n3jjbhzo5k2c",
+      "platform": "Bluesky"
+    },
+    {
+      "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/61",
+      "platform": "Tari Community forum"
     }
   ],
   "resourceIds": [

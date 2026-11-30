@@ -1,0 +1,38 @@
+{
+  "slug": "ootlegift",
+  "title": "OotleGift",
+  "creator": "zun_works",
+  "summary": "November 30, 2026: The current demo uses simulated amounts and local browser state. The Rust template stores a SHA-256 code hash; anyone holding the code can redeem once, and only the creator can reclaim after expiry. Cards without an expiry cannot be reclaimed. The creator reports engine tests, but publication is explicitly pending a funded Esmeralda account; neither testnet nor mainnet deployment is established. MIT source, original creator submission and server-extracted hosted text were reviewed. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+  "cardSummary": "Explore gift cards redeemed with secret codes and reclaimed after expiry through a walletless browser simulation.",
+  "cardStatus": "Browser simulation",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/60",
+  "publishedAt": "2026-11-30T02:54:03.541Z",
+  "updatedAt": "2026-11-30T02:54:03.541Z",
+  "sourceContentSha256": "48d2fe4a195f9026e62c9a1fd166e26d722a3f8dfc3120e15efe7bc2812f533a",
+  "repoUrl": "https://github.com/5himq/ootlegift",
+  "demoUrl": "https://5himq.github.io/ootlegift/",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/5himq/ootlegift"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-ootlegift-20261130.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-ootlegift-20261130.png",
+    "capturedAt": "2026-11-30T14:14:32.066Z",
+    "sourceRevision": "README-blob:4dae758a5e244cbc1a6143859e7417ce5f2bae56",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [
+    {
+      "url": "https://bsky.app/profile/zunworks.bsky.social/post/3n3ipzuhjnk2c",
+      "platform": "Bluesky"
+    }
+  ],
+  "resourceIds": [
+    "tari-ootle:component:ootlegift"
+  ]
+}
