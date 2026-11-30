@@ -1,0 +1,38 @@
+{
+  "slug": "ootle-milestone-escrow",
+  "title": "Ootle Escrow — Milestones",
+  "creator": "darendrarp",
+  "summary": "November 30, 2026: The creator explicitly states that the template is not published to Esmeralda or mainnet. The browser demo simulates one to eight milestones, exact funding, buyer approval, arbiter splits and refunds for undelivered expired work. Delivered work is never automatically refunded. Amounts are public; a disputed milestone can remain locked if the arbiter never rules. Creator-reported engine and simulation tests were not rerun. MIT source, original creator submission and server-extracted hosted text were reviewed. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+  "cardSummary": "Explore freelance milestone payments, dispute splits and overdue refunds through a walletless escrow simulation and Rust template.",
+  "cardStatus": "Browser simulation",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/63",
+  "publishedAt": "2026-11-30T13:46:07.248Z",
+  "updatedAt": "2026-11-30T13:46:07.248Z",
+  "sourceContentSha256": "90b6a30e9a1e2765f4e6ab67e3f9cf108728dabbaae4ef73738a0f28d8d9925a",
+  "repoUrl": "https://github.com/darendrarp/ootle-escrow",
+  "demoUrl": "https://darendrarp.github.io/ootle-escrow/",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/darendrarp/ootle-escrow"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-ootle-milestone-escrow-20261130.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-ootle-milestone-escrow-20261130.png",
+    "capturedAt": "2026-11-30T14:23:47.161Z",
+    "sourceRevision": "README-blob:5551547cad5382cb9619d1f794c2421c049c20c6",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [
+    {
+      "url": "https://bsky.app/profile/darendrarp.bsky.social/post/3n3jjtcwdsk23",
+      "platform": "Bluesky"
+    }
+  ],
+  "resourceIds": [
+    "tari-ootle:component:ootle-milestone-escrow"
+  ]
+}
