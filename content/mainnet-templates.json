@@ -1,6 +1,6 @@
 {
   "network": "mainnet",
-  "checkedAt": "2026-11-29T14:01:15.223Z",
+  "checkedAt": "2026-11-30T14:08:34.389Z",
   "sources": [
     "https://indexer-a.ootle.tari.com/templates/catalogue?limit=100",
     "https://indexer-b.ootle.tari.com/templates/catalogue?limit=100"
@@ -247,6 +247,15 @@
       "kind": "community",
       "binaryHash": "af3cf219f825f8b1ab4edf4ce762cfda494cee8fead5dcacb63a2235590f6c78",
       "authorPublicKey": "561844e9b304e08903a51bce4b24e41296ff56b9658982f93d634755e9d3e234",
+      "project": "Community template"
+    },
+    {
+      "name": "FrisketDesk",
+      "address": "70b6ed6e648bfbbf3aa562341cef9693bec9c36493fa8cf1d9b1ec15e4a23415",
+      "epoch": 39775,
+      "kind": "community",
+      "binaryHash": "0cbb3cdeaff0040d71cc1740c104a44eb570751b0c7a0cf1bd5e3f7077157813",
+      "authorPublicKey": "fad6c6db9a93344899172c592af841ab6fd9ddf15cbe555e18d441e885b82e10",
       "project": "Community template"
     },
     {

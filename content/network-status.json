@@ -791,25 +791,6 @@
       "testnetUrl": "https://testnet-explorer.tari.mw/tx/a4daa677c64833430ccb48e9f2da7a087e68da4b7c3acedccec77bed71f3ab12"
     },
     {
-      "ref": "tari-ootle:component:ootle-indexer-check",
-      "state": "both",
-      "checkedAt": "2026-11-27T18:47:28.826542+00:00",
-      "mainnetUrl": "https://luxedigitalnest.github.io/ldn-ootle-indexer-check/",
-      "testnetUrl": "https://luxedigitalnest.github.io/ldn-ootle-indexer-check/",
-      "evidenceUrl": "https://www.reddit.com/r/tari/comments/1y615sr/november_mvp_ootle_indexer_check_free_readonly/",
-      "evidence": "November 27, 2026: LuxeDigitalNest publishes an MIT-licensed browser diagnostic tool for the two official Ootle indexers on mainnet and Esmeralda. Current hosted HTML returned HTTP 200 and exposes both network options, live-check and explicitly captured-testnet modes, retention estimates and JSON export. The two indexers share one provider; agreement is not independent consensus or proof of settlement. Configured retention does not establish whether an individual record exists. Creator-reported November 26 tests and live requests were not rerun. This is off-chain read-only tooling, not a deployed smart contract. The Reddit announcement has no comments and says its forum entry is still being prepared. The genuine recording shows the README with scripts and downloads disabled; no submission code, wallet, transaction or report download was executed.",
-      "deploymentEvidence": {
-        "url": "https://luxedigitalnest.github.io/ldn-ootle-indexer-check/",
-        "observedAt": "2026-11-27T18:47:28.826542+00:00",
-        "detail": "Hosted diagnostic web page returned HTTP 200 with explicit Mainnet and Esmeralda options and allowlisted official indexer destinations. Off-chain tool deployment only; live diagnostic operations were not executed."
-      },
-      "showcase": {
-        "url": "https://luxedigitalnest.github.io/ldn-ootle-indexer-check/",
-        "label": "Mainnet / Testnet · Read-only diagnostics",
-        "summary": "Compare public Ootle indexer health, readiness and retention windows, then export dated diagnostic observations without connecting a wallet."
-      }
-    },
-    {
       "ref": "tari-ootle:component:sod-pay",
       "state": "mainnet",
       "checkedAt": "2026-11-29T14:09:08.502708+00:00",
@@ -842,6 +823,32 @@
       "checkedAt": "2026-11-29T14:15:32.655468+00:00",
       "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/58",
       "evidence": "November 29, 2026: The hosted browser simulation demonstrates a goal vault whose owner can withdraw only after reaching the goal or deadline; there is no early-withdraw path. It uses simulated funds without connecting a wallet. The creator reports eleven JavaScript engine tests, but the Rust template was not compiled and no deployed Ootle network is established. Prototype XTM terminology is not evidence of a Tari L1 mainnet integration. MIT source and hosted text were reviewed. The linked Reddit short URL was unavailable to the text reader; the public forum remains the original discovery source. The recording is a genuine README walkthrough with scripts and downloads disabled; no repository code, wallet or transaction was operated."
+    },
+    {
+      "ref": "tari-ootle:component:ootle-indexer-check",
+      "state": "both",
+      "checkedAt": "2026-11-27T18:47:28.826542+00:00",
+      "mainnetUrl": "https://luxedigitalnest.github.io/ldn-ootle-indexer-check/",
+      "testnetUrl": "https://luxedigitalnest.github.io/ldn-ootle-indexer-check/",
+      "evidenceUrl": "https://www.reddit.com/r/tari/comments/1y615sr/november_mvp_ootle_indexer_check_free_readonly/",
+      "evidence": "November 27, 2026: LuxeDigitalNest publishes an MIT-licensed browser diagnostic tool for the two official Ootle indexers on mainnet and Esmeralda. Current hosted HTML returned HTTP 200 and exposes both network options, live-check and explicitly captured-testnet modes, retention estimates and JSON export. The two indexers share one provider; agreement is not independent consensus or proof of settlement. Configured retention does not establish whether an individual record exists. Creator-reported November 26 tests and live requests were not rerun. This is off-chain read-only tooling, not a deployed smart contract. The Reddit announcement has no comments and says its forum entry is still being prepared. The genuine recording shows the README with scripts and downloads disabled; no submission code, wallet, transaction or report download was executed.",
+      "deploymentEvidence": {
+        "url": "https://luxedigitalnest.github.io/ldn-ootle-indexer-check/",
+        "observedAt": "2026-11-27T18:47:28.826542+00:00",
+        "detail": "Hosted diagnostic web page returned HTTP 200 with explicit Mainnet and Esmeralda options and allowlisted official indexer destinations. Off-chain tool deployment only; live diagnostic operations were not executed."
+      },
+      "showcase": {
+        "url": "https://luxedigitalnest.github.io/ldn-ootle-indexer-check/",
+        "label": "Mainnet / Testnet · Read-only diagnostics",
+        "summary": "Compare public Ootle indexer health, readiness and retention windows, then export dated diagnostic observations without connecting a wallet."
+      }
+    },
+    {
+      "ref": "tari-ootle:component:ootlegift",
+      "state": "unconfirmed",
+      "checkedAt": "2026-11-30T14:14:51.309012+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/60",
+      "evidence": "November 30, 2026: The current demo uses simulated amounts and local browser state. The Rust template stores a SHA-256 code hash; anyone holding the code can redeem once, and only the creator can reclaim after expiry. Cards without an expiry cannot be reclaimed. The creator reports engine tests, but publication is explicitly pending a funded Esmeralda account; neither testnet nor mainnet deployment is established. MIT source, original creator submission and server-extracted hosted text were reviewed. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated."
     }
   ]
 }
