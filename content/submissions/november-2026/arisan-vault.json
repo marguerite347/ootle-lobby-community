@@ -1,0 +1,32 @@
+{
+  "slug": "arisan-vault",
+  "title": "Arisan Vault",
+  "creator": "jimkis",
+  "summary": "December 1, 2026: The creator provides Rust source and a local browser simulation, with no current deployed-network claim. Members and rotation are fixed at creation. If a member stops depositing, earlier deposits can remain locked: no refund, kick or deadline path is implemented. Payout returns a bucket; the calling transaction delivers it to the intended member. Creator-reported tests were not rerun. MIT source and the original creator submission were reviewed; the README provides the local simulation path. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+  "cardSummary": "Explore rotating savings contributions and ordered payouts through an Ootle template and walletless simulation source.",
+  "cardStatus": "Source code · Deposits may lock",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/64",
+  "publishedAt": "2026-11-30T16:22:28.003Z",
+  "updatedAt": "2026-11-30T16:22:28.003Z",
+  "sourceContentSha256": "1f0873abd8cfd39ed58abe29c4d22cd03ddb86af38b53f34520f446653a20f29",
+  "repoUrl": "https://github.com/jkislew/tari-arisan-vault",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/jkislew/tari-arisan-vault"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-arisan-vault-20261201.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-arisan-vault-20261201.png",
+    "capturedAt": "2026-12-01T14:07:04.485Z",
+    "sourceRevision": "README-blob:b2b4f8d4b51f73afe56ded39d16a078f21391ccc",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [],
+  "resourceIds": [
+    "tari-ootle:component:arisan-vault"
+  ]
+}
