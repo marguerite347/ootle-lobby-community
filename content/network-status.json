@@ -875,6 +875,13 @@
       "checkedAt": "2026-11-30T14:24:19.028803+00:00",
       "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/63",
       "evidence": "November 30, 2026: The creator explicitly states that the template is not published to Esmeralda or mainnet. The browser demo simulates one to eight milestones, exact funding, buyer approval, arbiter splits and refunds for undelivered expired work. Delivered work is never automatically refunded. Amounts are public; a disputed milestone can remain locked if the arbiter never rules. Creator-reported engine and simulation tests were not rerun. MIT source, original creator submission and server-extracted hosted text were reviewed. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated."
+    },
+    {
+      "ref": "tari-ootle:component:arisan-vault",
+      "state": "unconfirmed",
+      "checkedAt": "2026-12-01T14:08:13.602216+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/64",
+      "evidence": "December 1, 2026: The creator provides Rust source and a local browser simulation, with no current deployed-network claim. Members and rotation are fixed at creation. If a member stops depositing, earlier deposits can remain locked: no refund, kick or deadline path is implemented. Payout returns a bucket; the calling transaction delivers it to the intended member. Creator-reported tests were not rerun. MIT source and the original creator submission were reviewed; the README provides the local simulation path. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated."
     }
   ]
 }

@@ -7388,6 +7388,51 @@
         "source": "Docs walkthrough"
       },
       "sourceContentSha256": "16f41679acbae268d65537ed0b53102fd56d32d0cdaacafe53d87d024b102acc"
+    },
+    {
+      "id": "tari-ootle:component:arisan-vault",
+      "key": "arisan-vault",
+      "type": "component",
+      "ecosystem": "tari-ootle",
+      "group": "Community projects",
+      "title": "Arisan Vault",
+      "summary": "December 1, 2026: The creator provides Rust source and a local browser simulation, with no current deployed-network claim. Members and rotation are fixed at creation. If a member stops depositing, earlier deposits can remain locked: no refund, kick or deadline path is implemented. Payout returns a bucket; the calling transaction delivers it to the intended member. Creator-reported tests were not rerun. MIT source and the original creator submission were reviewed; the README provides the local simulation path. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "status": "Source code · Deposits may lock",
+      "cardStatus": "Source code · Deposits may lock",
+      "cardSummary": "Explore rotating savings contributions and ordered payouts through an Ootle template and walletless simulation source.",
+      "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/64",
+      "repoUrl": "https://github.com/jkislew/tari-arisan-vault",
+      "docsUrl": "https://github.com/jkislew/tari-arisan-vault#readme",
+      "creator": {
+        "name": "jimkis",
+        "url": "https://github.com/jkislew"
+      },
+      "license": "MIT",
+      "network": "Deployment unconfirmed; source and local simulation",
+      "platform": "Browser · Source code",
+      "upstreamRevision": "README-blob:b2b4f8d4b51f73afe56ded39d16a078f21391ccc",
+      "sourceUpdatedAt": "2026-11-30T16:22:28.003Z",
+      "lastAttemptAt": "2026-12-01T14:08:13.602216+00:00",
+      "lastCheckedAt": "2026-12-01T14:08:13.602216+00:00",
+      "verification": "source-attested",
+      "readiness": "conceptual",
+      "tags": [
+        "ecosystem-resources",
+        "arisan-vault"
+      ],
+      "discussionLinks": [
+        {
+          "url": "https://community.tari.com/t/november-build-contest-thread-mvp/520/64",
+          "platform": "Tari Community forum",
+          "context": "Original creator submission"
+        }
+      ],
+      "preview": {
+        "video": "https://lobby.tari.com/previews/community/resource-arisan-vault-20261201.mp4",
+        "image": "https://lobby.tari.com/previews/community/resource-arisan-vault-20261201.png",
+        "source": "Docs walkthrough"
+      },
+      "sourceContentSha256": "3f2a4ed32f1e9ea1eb120457e4ace822d2b28a5c1fccbd5c59e9f3f31d3838ea"
     }
   ],
   "opportunities": [
