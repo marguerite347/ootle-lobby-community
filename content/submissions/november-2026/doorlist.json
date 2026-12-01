@@ -1,0 +1,38 @@
+{
+  "slug": "doorlist",
+  "title": "Doorlist",
+  "creator": "RAV3N",
+  "summary": "December 1, 2026: The creator identifies Esmeralda only. The current official testnet indexer returns the Doorlist template with 26 functions. Email or wallet sign-in is required for the hosted app; its text was not returned by the reader. Resale caps apply through the component; direct NFT transfers can bypass them. Public purchase calls link the buyer. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+  "cardSummary": "Explore event tickets, QR check-in, attendance badges and contract-mediated resale through an Esmeralda ticketing application.",
+  "cardStatus": "Testnet · Ticketing app",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/65",
+  "publishedAt": "2026-11-30T16:22:36.418Z",
+  "updatedAt": "2026-11-30T16:22:36.418Z",
+  "sourceContentSha256": "312398a717f8d52644db8a843964a11816df4faff2dcfe9277908b5a629fdeb9",
+  "repoUrl": "https://github.com/HeIsRav3n/doorlist",
+  "demoUrl": "https://doorlist-0zzy.onrender.com",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/HeIsRav3n/doorlist"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-doorlist-20261201.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-doorlist-20261201.png",
+    "capturedAt": "2026-12-01T14:16:44.233Z",
+    "sourceRevision": "README-blob:fed5def2333f366e219679b02945daa217f6242c",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [
+    {
+      "url": "https://www.youtube.com/watch?v=cOqPdUHpz0k",
+      "platform": "YouTube"
+    }
+  ],
+  "resourceIds": [
+    "tari-ootle:component:doorlist"
+  ]
+}

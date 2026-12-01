@@ -1,0 +1,38 @@
+{
+  "slug": "meetstone",
+  "title": "MeetStone",
+  "creator": "Jiggy",
+  "summary": "December 1, 2026: The hosted experience is a simulation and no network deployment is established. Claim links are copyable bearer tokens, not proof of unique humans or physical attendance. The current template lacks organizer access controls and does not enforce the proposed nullifier derivation. Counts are public from the first cast. Physical tapping and privacy improvements remain future work; displayed simulation fees and credentials do not establish live behavior. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+  "cardSummary": "Explore claim-ticket attendance counts and organizer views through a browser simulation, with Ootle template source for further development.",
+  "cardStatus": "Browser simulation",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/73",
+  "publishedAt": "2026-11-30T23:28:25.723Z",
+  "updatedAt": "2026-11-30T23:28:25.723Z",
+  "sourceContentSha256": "80484cc63008b79283bd49b8b95aa96683146486ef604561c4382f55c61db567",
+  "repoUrl": "https://github.com/jiggy-cadence/meetstone",
+  "demoUrl": "https://jiggy-cadence.github.io/meetstone/",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/jiggy-cadence/meetstone"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-meetstone-20261201.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-meetstone-20261201.png",
+    "capturedAt": "2026-12-01T14:19:09.071Z",
+    "sourceRevision": "README-blob:3ae0fcf7e9d23fe83537e34bd1c0412a629ebe78",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [
+    {
+      "url": "https://medium.com/@jiggyjigsters/meetstone-attendance-as-a-count-not-a-list-4b9aa3446e89",
+      "platform": "Medium"
+    }
+  ],
+  "resourceIds": [
+    "tari-ootle:component:meetstone"
+  ]
+}

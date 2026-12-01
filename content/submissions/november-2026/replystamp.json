@@ -1,0 +1,38 @@
+{
+  "slug": "replystamp",
+  "title": "ReplyStamp",
+  "creator": "snowdenzeng",
+  "summary": "December 1, 2026: The creator explicitly describes an undeployed simulation. One browser plays every role and message delivery is simulated. The recipient can reply and collect, waive payment, or leave funds refundable after expiry. The minimum is a client convention; a junk answer can still collect a stamp and set the response flag. This is not proof of meaningful replies or reputation quality. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+  "cardSummary": "Explore refundable message stamps, recipient replies and response histories through a walletless browser simulation and Ootle template source.",
+  "cardStatus": "Browser simulation",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/71",
+  "publishedAt": "2026-11-30T23:28:16.603Z",
+  "updatedAt": "2026-11-30T23:28:16.603Z",
+  "sourceContentSha256": "cf95b0ff9802d809e1cb1a16b977d0192004dcb2f10c17df97ffd7a64e432b39",
+  "repoUrl": "https://github.com/Snedz/replystamp",
+  "demoUrl": "https://snedz.github.io/replystamp/",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/Snedz/replystamp"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-replystamp-20261201.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-replystamp-20261201.png",
+    "capturedAt": "2026-12-01T14:18:32.629Z",
+    "sourceRevision": "README-blob:f507af66f4e0f0ee103356d8672d65a8db8474c4",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [
+    {
+      "url": "https://youtu.be/4-yTQDvLnQU",
+      "platform": "YouTube"
+    }
+  ],
+  "resourceIds": [
+    "tari-ootle:component:replystamp"
+  ]
+}

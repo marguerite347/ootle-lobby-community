@@ -1,0 +1,38 @@
+{
+  "slug": "ootle-guard",
+  "title": "OotleGuard",
+  "creator": "frds3445",
+  "summary": "December 1, 2026: The README and hosted text describe mainnet and Esmeralda read-only indexer inspection, manifest heuristics and a treasury simulation. No deployment receipt for its own vault was established. Warnings and fee estimates are creator-provided analysis, not a security audit or guaranteed protection. No transaction was submitted. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+  "cardSummary": "Inspect Ootle manifests and published template interfaces, with a separate simulated treasury-vault workflow and heuristic transaction warnings.",
+  "cardStatus": "Web tool · Vault simulation",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/67",
+  "publishedAt": "2026-11-30T19:26:52.056Z",
+  "updatedAt": "2026-11-30T19:26:52.056Z",
+  "sourceContentSha256": "198d3bf8707777e4f391923c3a85ac2c26f90eb3b7c00a4a920e9d73a4cb78ba",
+  "repoUrl": "https://github.com/frds3445/ootle-guard",
+  "demoUrl": "https://frds3445.github.io/ootle-guard/",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/frds3445/ootle-guard"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-ootle-guard-20261201.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-ootle-guard-20261201.png",
+    "capturedAt": "2026-12-01T14:17:20.287Z",
+    "sourceRevision": "README-blob:0f8ff814ffc57fe241d3dbf0738a0b4e2a3dd55f",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [
+    {
+      "url": "https://www.reddit.com/r/tari/comments/1y9dne0/ootleguard_preflight_manifest_firewall_live/",
+      "platform": "Reddit"
+    }
+  ],
+  "resourceIds": [
+    "tari-ootle:component:ootle-guard"
+  ]
+}

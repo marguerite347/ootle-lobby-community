@@ -1,0 +1,38 @@
+{
+  "slug": "tacita",
+  "title": "tacita",
+  "creator": "hackid",
+  "summary": "December 1, 2026: The creator documents a mainnet Campaign template and CLI payouts for up to 16 recipients. The current official mainnet indexer returns the documented component as up, version 1. The contract records the total and count, not each recipient share; checking the fingerprint requires the complete list. Creator examples use test accounts. The website checks fingerprints; payout operations require wallet tooling. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+  "cardSummary": "Prepare grouped confidential bounty or ambassador payouts and compare a complete recipient list against its published fingerprint.",
+  "cardStatus": "Mainnet · CLI and web tool",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/68",
+  "publishedAt": "2026-11-30T19:26:58.380Z",
+  "updatedAt": "2026-11-30T19:26:58.380Z",
+  "sourceContentSha256": "dca828e63bab4883e9a6bc2732fc2b72ac81c63bba50a41ce3db182549cb8797",
+  "repoUrl": "https://github.com/hackid02/tacita",
+  "demoUrl": "https://hackid02.github.io/tacita",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/hackid02/tacita"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-tacita-20261201.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-tacita-20261201.png",
+    "capturedAt": "2026-12-01T14:17:38.353Z",
+    "sourceRevision": "README-blob:5a94b0173d736e70bb65c8f40742f1e1d4cb731e",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [
+    {
+      "url": "https://youtu.be/n1RHQiEAPUk",
+      "platform": "YouTube"
+    }
+  ],
+  "resourceIds": [
+    "tari-ootle:component:tacita"
+  ]
+}

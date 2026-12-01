@@ -458,5 +458,135 @@
       "reviewedAt": "2026-12-01T14:08:13.602216+00:00",
       "scope": "Genuine continuous README scroll, scripts and downloads disabled; opening, middle and closing reviewed. No application execution claim."
     }
+  },
+  {
+    "id": "tari-ootle:component:doorlist",
+    "slug": "doorlist",
+    "url": "https://doorlist-0zzy.onrender.com",
+    "source": "capture",
+    "video": "/previews/community/resource-doorlist-20261201.mp4",
+    "image": "/previews/community/resource-doorlist-20261201.png",
+    "caption": "Docs walkthrough",
+    "review": {
+      "reviewedAt": "2026-12-01T14:19:28.625110+00:00",
+      "scope": "Genuine continuous README scroll, scripts and downloads disabled; opening, middle and closing reviewed. No application execution claim."
+    }
+  },
+  {
+    "id": "tari-ootle:component:wasiat",
+    "slug": "wasiat",
+    "url": "https://dimasamirul1899-afk.github.io/tari-wasiat-vault/web/index.html",
+    "source": "capture",
+    "video": "/previews/community/resource-wasiat-20261201.mp4",
+    "image": "/previews/community/resource-wasiat-20261201.png",
+    "caption": "Docs walkthrough",
+    "review": {
+      "reviewedAt": "2026-12-01T14:19:28.625110+00:00",
+      "scope": "Genuine continuous README scroll, scripts and downloads disabled; opening, middle and closing reviewed. No application execution claim."
+    }
+  },
+  {
+    "id": "tari-ootle:component:ootle-guard",
+    "slug": "ootle-guard",
+    "url": "https://frds3445.github.io/ootle-guard/",
+    "source": "capture",
+    "video": "/previews/community/resource-ootle-guard-20261201.mp4",
+    "image": "/previews/community/resource-ootle-guard-20261201.png",
+    "caption": "Docs walkthrough",
+    "review": {
+      "reviewedAt": "2026-12-01T14:19:28.625110+00:00",
+      "scope": "Genuine continuous README scroll, scripts and downloads disabled; opening, middle and closing reviewed. No application execution claim."
+    }
+  },
+  {
+    "id": "tari-ootle:component:tacita",
+    "slug": "tacita",
+    "url": "https://hackid02.github.io/tacita",
+    "source": "capture",
+    "video": "/previews/community/resource-tacita-20261201.mp4",
+    "image": "/previews/community/resource-tacita-20261201.png",
+    "caption": "Docs walkthrough",
+    "review": {
+      "reviewedAt": "2026-12-01T14:19:28.625110+00:00",
+      "scope": "Genuine continuous README scroll, scripts and downloads disabled; opening, middle and closing reviewed. No application execution claim."
+    }
+  },
+  {
+    "id": "tari-ootle:component:bersama",
+    "slug": "bersama",
+    "url": "https://araupooo.github.io/bersama/",
+    "source": "capture",
+    "video": "/previews/community/resource-bersama-20261201.mp4",
+    "image": "/previews/community/resource-bersama-20261201.png",
+    "caption": "Docs walkthrough",
+    "review": {
+      "reviewedAt": "2026-12-01T14:19:28.625110+00:00",
+      "scope": "Genuine continuous README scroll, scripts and downloads disabled; opening, middle and closing reviewed. No application execution claim."
+    }
+  },
+  {
+    "id": "tari-ootle:component:auction-house",
+    "slug": "auction-house",
+    "url": "https://canyahale.github.io/tari-auction-house/",
+    "source": "capture",
+    "video": "/previews/community/resource-auction-house-20261201.mp4",
+    "image": "/previews/community/resource-auction-house-20261201.png",
+    "caption": "Docs walkthrough",
+    "review": {
+      "reviewedAt": "2026-12-01T14:19:28.625110+00:00",
+      "scope": "Genuine continuous README scroll, scripts and downloads disabled; opening, middle and closing reviewed. No application execution claim."
+    }
+  },
+  {
+    "id": "tari-ootle:component:replystamp",
+    "slug": "replystamp",
+    "url": "https://snedz.github.io/replystamp/",
+    "source": "capture",
+    "video": "/previews/community/resource-replystamp-20261201.mp4",
+    "image": "/previews/community/resource-replystamp-20261201.png",
+    "caption": "Docs walkthrough",
+    "review": {
+      "reviewedAt": "2026-12-01T14:19:28.625110+00:00",
+      "scope": "Genuine continuous README scroll, scripts and downloads disabled; opening, middle and closing reviewed. No application execution claim."
+    }
+  },
+  {
+    "id": "tari-ootle:component:verdict",
+    "slug": "verdict",
+    "url": "https://verdict-tari.vercel.app/",
+    "source": "capture",
+    "video": "/previews/community/resource-verdict-20261201.mp4",
+    "image": "/previews/community/resource-verdict-20261201.png",
+    "caption": "Docs walkthrough",
+    "review": {
+      "reviewedAt": "2026-12-01T14:19:28.625110+00:00",
+      "scope": "Genuine continuous README scroll, scripts and downloads disabled; opening, middle and closing reviewed. No application execution claim."
+    }
+  },
+  {
+    "id": "tari-ootle:component:meetstone",
+    "slug": "meetstone",
+    "url": "https://jiggy-cadence.github.io/meetstone/",
+    "source": "capture",
+    "video": "/previews/community/resource-meetstone-20261201.mp4",
+    "image": "/previews/community/resource-meetstone-20261201.png",
+    "caption": "Docs walkthrough",
+    "review": {
+      "reviewedAt": "2026-12-01T14:19:28.625110+00:00",
+      "scope": "Genuine continuous README scroll, scripts and downloads disabled; opening, middle and closing reviewed. No application execution claim."
+    }
+  },
+  {
+    "id": "tari-ootle:component:frisket",
+    "slug": "frisket",
+    "url": "https://frisket.vercel.app",
+    "source": "capture",
+    "video": "/previews/community/resource-frisket-20261201.mp4",
+    "image": "/previews/community/resource-frisket-20261201.png",
+    "caption": "Docs walkthrough",
+    "review": {
+      "reviewedAt": "2026-12-01T14:19:45.858074+00:00",
+      "scope": "Genuine continuous README scroll, scripts and downloads disabled; opening, middle and closing reviewed. No application execution claim."
+    }
   }
 ]
