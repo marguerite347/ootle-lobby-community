@@ -882,6 +882,112 @@
       "checkedAt": "2026-12-01T14:08:13.602216+00:00",
       "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/64",
       "evidence": "December 1, 2026: The creator provides Rust source and a local browser simulation, with no current deployed-network claim. Members and rotation are fixed at creation. If a member stops depositing, earlier deposits can remain locked: no refund, kick or deadline path is implemented. Payout returns a bucket; the calling transaction delivers it to the intended member. Creator-reported tests were not rerun. MIT source and the original creator submission were reviewed; the README provides the local simulation path. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated."
+    },
+    {
+      "ref": "tari-ootle:component:doorlist",
+      "state": "testnet",
+      "checkedAt": "2026-12-01T14:19:28.625110+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/65",
+      "evidence": "December 1, 2026: The creator identifies Esmeralda only. The current official testnet indexer returns the Doorlist template with 26 functions. Email or wallet sign-in is required for the hosted app; its text was not returned by the reader. Resale caps apply through the component; direct NFT transfers can bypass them. Public purchase calls link the buyer. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "testnetUrl": "https://doorlist-0zzy.onrender.com"
+    },
+    {
+      "ref": "tari-ootle:component:wasiat",
+      "state": "unconfirmed",
+      "checkedAt": "2026-12-01T14:19:28.625110+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/66",
+      "evidence": "December 1, 2026: The hosted page explicitly presents a simulation. Rust template source is available; neither network deployment is established. The owner can refresh the inactivity deadline or cancel the whole vault, and the beneficiary can claim after the deadline. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated."
+    },
+    {
+      "ref": "tari-ootle:component:ootle-guard",
+      "state": "unconfirmed",
+      "checkedAt": "2026-12-01T14:19:28.625110+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/67",
+      "evidence": "December 1, 2026: The README and hosted text describe mainnet and Esmeralda read-only indexer inspection, manifest heuristics and a treasury simulation. No deployment receipt for its own vault was established. Warnings and fee estimates are creator-provided analysis, not a security audit or guaranteed protection. No transaction was submitted. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated."
+    },
+    {
+      "ref": "tari-ootle:component:tacita",
+      "state": "mainnet",
+      "checkedAt": "2026-12-01T14:19:28.625110+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/68",
+      "evidence": "December 1, 2026: The creator documents a mainnet Campaign template and CLI payouts for up to 16 recipients. The current official mainnet indexer returns the documented component as up, version 1. The contract records the total and count, not each recipient share; checking the fingerprint requires the complete list. Creator examples use test accounts. The website checks fingerprints; payout operations require wallet tooling. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "mainnetUrl": "https://hackid02.github.io/tacita",
+      "deploymentEvidence": {
+        "url": "https://indexer-a.ootle.tari.com/substates/component_ca69fa858edc3f0a6ba10cd090163b16ddf84e618ff290d0f851855d34ef0347",
+        "observedAt": "2026-12-01T14:17:53.436730+00:00",
+        "detail": "The creator documents a mainnet Campaign template and CLI payouts for up to 16 recipients. The current official mainnet indexer returns the documented component as up, version 1. The contract records the total and count, not each recipient share; checking the fingerprint requires the complete list. Creator examples use test accounts. The website checks fingerprints; payout operations require wallet tooling."
+      },
+      "showcase": {
+        "url": "https://hackid02.github.io/tacita",
+        "label": "Mainnet \u00b7 CLI and web tool",
+        "summary": "Prepare grouped confidential bounty or ambassador payouts and compare a complete recipient list against its published fingerprint."
+      }
+    },
+    {
+      "ref": "tari-ootle:component:bersama",
+      "state": "testnet",
+      "checkedAt": "2026-12-01T14:19:28.625110+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/69",
+      "evidence": "December 1, 2026: The November 27\u201328 README update and current official testnet template supersede the older undeployed note. The indexer returns Bersama with 12 functions. The hosted demo remains a simulation. Threshold approvals govern streams and cancellation; reserves are allocated at proposal time. Amounts are public. Simulated 20-second epochs do not represent network timing. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "testnetUrl": "https://araupooo.github.io/bersama/"
+    },
+    {
+      "ref": "tari-ootle:component:auction-house",
+      "state": "testnet",
+      "checkedAt": "2026-12-01T14:19:28.625110+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/70",
+      "evidence": "December 1, 2026: The edited creator submission identifies Esmeralda deployment; the current official testnet indexer returns Auction with four functions. This supersedes older future-tense README deployment wording. The template returns outbid funds, permits settlement after the deadline and splits proceeds 99 percent to the seller and 1 percent to fees. Seller cancellation is allowed only before bids. Hosted-page text was not returned; the recording reviews source documentation. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "testnetUrl": "https://canyahale.github.io/tari-auction-house/"
+    },
+    {
+      "ref": "tari-ootle:component:replystamp",
+      "state": "unconfirmed",
+      "checkedAt": "2026-12-01T14:19:28.625110+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/71",
+      "evidence": "December 1, 2026: The creator explicitly describes an undeployed simulation. One browser plays every role and message delivery is simulated. The recipient can reply and collect, waive payment, or leave funds refundable after expiry. The minimum is a client convention; a junk answer can still collect a stamp and set the response flag. This is not proof of meaningful replies or reputation quality. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated."
+    },
+    {
+      "ref": "tari-ootle:component:verdict",
+      "state": "mainnet",
+      "checkedAt": "2026-12-01T14:19:28.625110+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/72",
+      "evidence": "December 1, 2026: The creator identifies mainnet Court, MilestoneEscrow and PaymentEscrow templates, all present in the current published-template catalogue. The official mainnet indexer returns the documented Court component as up, version 16. Escrows retain funds and execute rulings; initial panels have three jurors and appeals use seven. The documented first dispute used creator-controlled accounts, not an independently observed customer case. Bonds and dispute fees apply. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "mainnetUrl": "https://verdict-tari.vercel.app/",
+      "deploymentEvidence": {
+        "url": "https://indexer-a.ootle.tari.com/substates/component_c10f3cdd3dca1a72aa193541085ddf0371ba9714911b69787c05d8c55964eeb8",
+        "observedAt": "2026-12-01T14:17:53.436730+00:00",
+        "detail": "The creator identifies mainnet Court, MilestoneEscrow and PaymentEscrow templates, all present in the current published-template catalogue. The official mainnet indexer returns the documented Court component as up, version 16. Escrows retain funds and execute rulings; initial panels have three jurors and appeals use seven. The documented first dispute used creator-controlled accounts, not an independently observed customer case. Bonds and dispute fees apply."
+      },
+      "showcase": {
+        "url": "https://verdict-tari.vercel.app/",
+        "label": "Mainnet \u00b7 Arbitration tooling",
+        "summary": "Explore bonded-juror dispute rulings for milestone and payment escrows, with commit-reveal votes and a larger appeal panel."
+      }
+    },
+    {
+      "ref": "tari-ootle:component:meetstone",
+      "state": "unconfirmed",
+      "checkedAt": "2026-12-01T14:19:28.625110+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/73",
+      "evidence": "December 1, 2026: The hosted experience is a simulation and no network deployment is established. Claim links are copyable bearer tokens, not proof of unique humans or physical attendance. The current template lacks organizer access controls and does not enforce the proposed nullifier derivation. Counts are public from the first cast. Physical tapping and privacy improvements remain future work; displayed simulation fees and credentials do not establish live behavior. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated."
+    },
+    {
+      "ref": "tari-ootle:component:frisket",
+      "state": "mainnet",
+      "checkedAt": "2026-12-01T14:19:45.858074+00:00",
+      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/74",
+      "evidence": "December 1, 2026: The current mainnet template catalogue contains the creator's FrisketDesk address, and the hosted page identifies mainnet with that same address. Every Try both sides action sends real mainnet transactions; none was operated. The creator describes partial sketch payment, payment on encrypted-key claim, deadline refunds and an arbiter path with a timeout split. Amounts are public and order-link secrets must be protected. These are source-backed design descriptions, not independently tested payment guarantees. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "mainnetUrl": "https://frisket.vercel.app",
+      "deploymentEvidence": {
+        "url": "https://indexer-a.ootle.tari.com/templates/70b6ed6e648bfbbf3aa562341cef9693bec9c36493fa8cf1d9b1ec15e4a23415",
+        "observedAt": "2026-12-01T14:17:53.436730+00:00",
+        "detail": "The current mainnet template catalogue contains the creator's FrisketDesk address, and the hosted page identifies mainnet with that same address. Every Try both sides action sends real mainnet transactions; none was operated. The creator describes partial sketch payment, payment on encrypted-key claim, deadline refunds and an arbiter path with a timeout split. Amounts are public and order-link secrets must be protected. These are source-backed design descriptions, not independently tested payment guarantees."
+      },
+      "showcase": {
+        "url": "https://frisket.vercel.app",
+        "label": "Mainnet \u00b7 Escrow \u00b7 Transactions spend funds",
+        "summary": "Explore commission escrow with sketch payments, encrypted final delivery, deadline refunds and an arbiter-assisted dispute path."
+      }
     }
   ]
 }

@@ -1,0 +1,38 @@
+{
+  "slug": "verdict",
+  "title": "Verdict",
+  "creator": "RastaDev",
+  "summary": "December 1, 2026: The creator identifies mainnet Court, MilestoneEscrow and PaymentEscrow templates, all present in the current published-template catalogue. The official mainnet indexer returns the documented Court component as up, version 16. Escrows retain funds and execute rulings; initial panels have three jurors and appeals use seven. The documented first dispute used creator-controlled accounts, not an independently observed customer case. Bonds and dispute fees apply. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+  "cardSummary": "Explore bonded-juror dispute rulings for milestone and payment escrows, with commit-reveal votes and a larger appeal panel.",
+  "cardStatus": "Mainnet · Arbitration tooling",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/72",
+  "publishedAt": "2026-11-30T23:28:21.279Z",
+  "updatedAt": "2026-11-30T23:28:21.279Z",
+  "sourceContentSha256": "ef1408d381de4dee717f13816296b1c28ccaafba267d7ad10437876909c58e92",
+  "repoUrl": "https://github.com/Jayanng/verdict",
+  "demoUrl": "https://verdict-tari.vercel.app/",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/Jayanng/verdict"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-verdict-20261201.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-verdict-20261201.png",
+    "capturedAt": "2026-12-01T14:18:50.811Z",
+    "sourceRevision": "README-blob:b92f33e6ec3aba41a1612e656ced56667c287d38",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [
+    {
+      "url": "https://medium.com/@adejokebtc/the-deal-broke-the-money-is-stuck-three-strangers-decide-86b3f4b22efd",
+      "platform": "Medium"
+    }
+  ],
+  "resourceIds": [
+    "tari-ootle:component:verdict"
+  ]
+}

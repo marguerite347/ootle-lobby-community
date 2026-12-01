@@ -1,0 +1,38 @@
+{
+  "slug": "wasiat",
+  "title": "Wasiat",
+  "creator": "WAJEXYZ",
+  "summary": "December 1, 2026: The hosted page explicitly presents a simulation. Rust template source is available; neither network deployment is established. The owner can refresh the inactivity deadline or cancel the whole vault, and the beneficiary can claim after the deadline. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+  "cardSummary": "Explore inheritance-vault heartbeats, beneficiary claims after inactivity and owner cancellation through a walletless browser simulation.",
+  "cardStatus": "Browser simulation",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/66",
+  "publishedAt": "2026-11-30T16:22:42.750Z",
+  "updatedAt": "2026-11-30T16:22:42.750Z",
+  "sourceContentSha256": "7ee67d7f9a30232259e3a7c5a26287526494ef9bb34cf2476b7ad3b3770f8e16",
+  "repoUrl": "https://github.com/dimasamirul1899-afk/tari-wasiat-vault",
+  "demoUrl": "https://dimasamirul1899-afk.github.io/tari-wasiat-vault/web/index.html",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/dimasamirul1899-afk/tari-wasiat-vault"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-wasiat-20261201.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-wasiat-20261201.png",
+    "capturedAt": "2026-12-01T14:17:02.260Z",
+    "sourceRevision": "README-blob:1ff3ebb5495a60f2f98747a7d01f8e1831719fe3",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [
+    {
+      "url": "https://www.reddit.com/u/zyxejaw/s/VdETwc2KLo",
+      "platform": "Reddit"
+    }
+  ],
+  "resourceIds": [
+    "tari-ootle:component:wasiat"
+  ]
+}

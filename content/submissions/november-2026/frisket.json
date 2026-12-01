@@ -1,0 +1,38 @@
+{
+  "slug": "frisket",
+  "title": "Frisket",
+  "creator": "rayyer",
+  "summary": "December 1, 2026: The current mainnet template catalogue contains the creator's FrisketDesk address, and the hosted page identifies mainnet with that same address. Every Try both sides action sends real mainnet transactions; none was operated. The creator describes partial sketch payment, payment on encrypted-key claim, deadline refunds and an arbiter path with a timeout split. Amounts are public and order-link secrets must be protected. These are source-backed design descriptions, not independently tested payment guarantees. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+  "cardSummary": "Explore commission escrow with sketch payments, encrypted final delivery, deadline refunds and an arbiter-assisted dispute path.",
+  "cardStatus": "Mainnet · Escrow · Transactions spend funds",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/74",
+  "publishedAt": "2026-11-30T23:34:44.904Z",
+  "updatedAt": "2026-11-30T23:34:44.904Z",
+  "sourceContentSha256": "81a68c90e908c7da5d5bbd47e163afc6ec310b3705d1a9f38b9390e38f2cbc77",
+  "repoUrl": "https://github.com/RaYYeR220/frisket",
+  "demoUrl": "https://frisket.vercel.app",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/RaYYeR220/frisket"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-frisket-20261201.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-frisket-20261201.png",
+    "capturedAt": "2026-12-01T14:19:27.072Z",
+    "sourceRevision": "README-blob:2504e25c22fabe7774495f9ce8a56953709afc88",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [
+    {
+      "url": "https://www.reddit.com/r/tari/s/VcCFHt8eeC",
+      "platform": "Reddit"
+    }
+  ],
+  "resourceIds": [
+    "tari-ootle:component:frisket"
+  ]
+}

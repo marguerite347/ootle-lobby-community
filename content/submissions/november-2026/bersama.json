@@ -1,0 +1,38 @@
+{
+  "slug": "bersama",
+  "title": "BERSAMA",
+  "creator": "myoseoja",
+  "summary": "December 1, 2026: The November 27–28 README update and current official testnet template supersede the older undeployed note. The indexer returns Bersama with 12 functions. The hosted demo remains a simulation. Threshold approvals govern streams and cancellation; reserves are allocated at proposal time. Amounts are public. Simulated 20-second epochs do not represent network timing. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+  "cardSummary": "Explore shared-treasury approvals, scheduled payment streams and cancellation through an Esmeralda template and walletless browser simulation.",
+  "cardStatus": "Testnet template · Browser simulation",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/69",
+  "publishedAt": "2026-11-30T23:23:39.736Z",
+  "updatedAt": "2026-11-30T23:23:39.736Z",
+  "sourceContentSha256": "7aac5ee94a488901ddef33111e2d48d8493e5c21665176ec71f9808193f5f12b",
+  "repoUrl": "https://github.com/araupooo/bersama",
+  "demoUrl": "https://araupooo.github.io/bersama/",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/araupooo/bersama"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-bersama-20261201.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-bersama-20261201.png",
+    "capturedAt": "2026-12-01T14:17:56.341Z",
+    "sourceRevision": "README-blob:c13a0a92cab38911e3dd8795cfda7c35fdfb19b6",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [
+    {
+      "url": "https://www.reddit.com/r/tari/comments/1y9n2yg/bersama_a_shared_treasury_that_streams_pay_on/",
+      "platform": "Reddit"
+    }
+  ],
+  "resourceIds": [
+    "tari-ootle:component:bersama"
+  ]
+}

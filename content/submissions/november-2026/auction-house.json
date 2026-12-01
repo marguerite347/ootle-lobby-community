@@ -1,0 +1,38 @@
+{
+  "slug": "auction-house",
+  "title": "Auction House",
+  "creator": "otoyo4real",
+  "summary": "December 1, 2026: The edited creator submission identifies Esmeralda deployment; the current official testnet indexer returns Auction with four functions. This supersedes older future-tense README deployment wording. The template returns outbid funds, permits settlement after the deadline and splits proceeds 99 percent to the seller and 1 percent to fees. Seller cancellation is allowed only before bids. Hosted-page text was not returned; the recording reviews source documentation. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+  "cardSummary": "Explore NFT and fungible-asset auctions with outbid refunds, deadline settlement and a fixed seller-fee split.",
+  "cardStatus": "Testnet template",
+  "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/70",
+  "publishedAt": "2026-11-30T23:28:11.154Z",
+  "updatedAt": "2026-12-01T09:55:46.511Z",
+  "sourceContentSha256": "ace31f5b65cf20b17b6c76def00b567256d8580ff35e40c5574b6f4855a679ba",
+  "repoUrl": "https://github.com/canyahale/tari-auction-house",
+  "demoUrl": "https://canyahale.github.io/tari-auction-house/",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Browser · Source code",
+      "sourceUrl": "https://github.com/canyahale/tari-auction-house"
+    }
+  ],
+  "recording": {
+    "url": "https://lobby.tari.com/previews/community/resource-auction-house-20261201.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-auction-house-20261201.png",
+    "capturedAt": "2026-12-01T14:18:14.423Z",
+    "sourceRevision": "README-blob:52290173d71c0b44fab8665cd2af7e882932e844",
+    "kind": "public-page",
+    "credit": "Docs walkthrough"
+  },
+  "discussionLinks": [
+    {
+      "url": "https://x.com/Crist1133/status/2127702837496881649",
+      "platform": "X"
+    }
+  ],
+  "resourceIds": [
+    "tari-ootle:component:auction-house"
+  ]
+}
