@@ -934,9 +934,9 @@
     {
       "ref": "tari-ootle:component:auction-house",
       "state": "testnet",
-      "checkedAt": "2026-12-01T14:19:28.625110+00:00",
-      "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/70",
-      "evidence": "December 1, 2026: The edited creator submission identifies Esmeralda deployment; the current official testnet indexer returns Auction with four functions. This supersedes older future-tense README deployment wording. The template returns outbid funds, permits settlement after the deadline and splits proceeds 99 percent to the seller and 1 percent to fees. Seller cancellation is allowed only before bids. Hosted-page text was not returned; the recording reviews source documentation. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "checkedAt": "2026-12-02T14:39:51.113256+00:00",
+      "evidenceUrl": "https://github.com/canyahale/tari-auction-house/blob/c132da3100d3af9b233c4df1977bf70d9e531e8e/README.md",
+      "evidence": "December 2, 2026: The current README now documents an Esmeralda deployment and a hosted Live mode that reads the auction from the chain. The public testnet explorer shows the documented Auction component and its 0.5 tTARI holding; the hosted page exposes Demo and Live modes. This remains testnet-only. Outbid refunds, deadline settlement, a 99 percent seller / 1 percent fee split, and cancellation before bids are described in the MIT source. The refreshed recording walks through the README with scripts and downloads disabled; no bidding, wallet connection or third-party code execution was performed.",
       "testnetUrl": "https://canyahale.github.io/tari-auction-house/"
     },
     {
