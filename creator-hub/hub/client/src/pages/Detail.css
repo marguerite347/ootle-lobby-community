@@ -15,7 +15,7 @@
 .resource-body { display: grid; gap: 2rem; margin: 2rem 0; align-items: start; }
 .resource-main, .resource-sidebar { min-width: 0; }
 .resource-main > .panel { background: transparent; border: 0; padding: .5rem 0 1.75rem; }
-.resource-main p { max-width: 65ch; }
+.resource-main p { max-width: 65ch; overflow-wrap: anywhere; }
 .resource-review-details summary { cursor: pointer; font-weight: 600; min-height: 44px; display: list-item; padding: .65rem 0; box-sizing: border-box; }
 .resource-review-details p { margin: 1rem 0; line-height: 1.65; overflow-wrap: anywhere; }
 .resource-main .spread { flex-wrap: wrap; gap: 1rem; }
