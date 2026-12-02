@@ -187,17 +187,16 @@
   {
     "id": "tari-ootle:app:outruna",
     "slug": "outruna",
-    "url": "https://github.com/solvetony/outruna#readme-ov-file",
+    "url": "https://github.com/solvetony/outruna/blob/6a342a79885a8b5564cd3fd1d4c605d88c988e07/docs/tari.md",
     "source": "capture",
-    "video": "/previews/media-9c2bfa61603bb2ec444ac5d668846f77cc8452ff1d23285035d18cb82e43d93e.mp4",
-    "image": "/previews/media-74706962292a4fb778d4f5d4a33add56c0483da2e6465b1b49fd85a2948bee2e.poster.png",
+    "video": "/previews/community/resource-outruna-20261202.mp4",
+    "image": "/previews/community/resource-outruna-20261202.png",
     "review": {
-      "reviewedAt": "2026-10-03",
-      "videoSha256": "9c2bfa61603bb2ec444ac5d668846f77cc8452ff1d23285035d18cb82e43d93e",
-      "scope": "Public repository overview",
-      "notes": "Recorded from the project public page in Chrome. Opening and motion frames reviewed; no login, wallet creation, secrets, transactions, or gameplay claim.",
-      "captureFrames": 19
-    }
+      "reviewedAt": "2026-12-02T14:18:02.634878+00:00",
+      "sourceRevision": "6a342a79885a8b5564cd3fd1d4c605d88c988e07",
+      "scope": "Genuine static documentation scroll; scripts and downloads disabled. Opening, middle and closing inspected. No wallet or transaction operated."
+    },
+    "caption": "Docs walkthrough"
   },
   {
     "id": "tari-ootle:app:caravel",
