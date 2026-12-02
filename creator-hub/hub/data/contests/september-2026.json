@@ -352,7 +352,7 @@
       "creatorId": "forum-tony",
       "repoUrl": "https://github.com/solvetony/outruna",
       "demoUrl": "https://outruna.top",
-      "summary": "Multi-network wallet with Tari Mainnet support and locally held Tari keys.",
+      "summary": "Manage Ootle TARI and Tari L1 XTM in a multi-network wallet with locally held recovery keys.",
       "postNumber": 24,
       "postId": 1611,
       "sourceUrl": "https://community.tari.com/t/september-contest-thread/324/24",
@@ -360,9 +360,16 @@
       "socialUrl": "https://x.com/outruna_wallet/status/2104480069368578333",
       "paymentAddressPresent": true,
       "license": "MIT",
-      "updates": [],
-      "notes": "Requirements recorded from public submission; originality, eligibility, safety and Council acceptance are not independently certified.",
-      "network": "Tari Mainnet and EVM (submission-reported)",
+      "updates": [
+        {
+          "publishedAt": "2026-12-01T19:20:32Z",
+          "summary": "Creator announced Ootle L2 transfers and XTM bridging.",
+          "url": "https://community.tari.com/t/tari-faucet-xtm-mainnet/394/2",
+          "postNumber": 2
+        }
+      ],
+      "notes": "Requirements recorded from public submission; originality, eligibility, safety and Council acceptance are not independently certified. December 2, 2026: Tony announced Ootle transfers and XTM bridging on December 1. The live /napi/version endpoint reports commit 6a342a79885a8b5564cd3fd1d4c605d88c988e07, whose documentation configures Ootle mainnet through indexer-a.ootle.tari.com. The landing page still emphasizes Tari L1. Encrypted backup and password are required for recovery; Telegram/email login alone cannot restore Tari keys. XTM burns are irreversible and require 785 L1 confirmations (about 26 hours). This is a genuine documentation walkthrough of that deployed revision, not wallet or transaction testing.",
+      "network": "Ootle mainnet (TARI) · Tari L1 mainnet (XTM)",
       "publishedAt": "2026-09-28T08:21:15.071Z"
     },
     {

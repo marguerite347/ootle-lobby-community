@@ -988,6 +988,24 @@
         "label": "Mainnet \u00b7 Escrow \u00b7 Transactions spend funds",
         "summary": "Explore commission escrow with sketch payments, encrypted final delivery, deadline refunds and an arbiter-assisted dispute path."
       }
+    },
+    {
+      "ref": "tari-ootle:app:outruna",
+      "state": "mainnet",
+      "mainnetUrl": "https://outruna.top",
+      "checkedAt": "2026-12-02T14:18:02.634878+00:00",
+      "evidenceUrl": "https://community.tari.com/t/tari-faucet-xtm-mainnet/394/2",
+      "evidence": "December 2, 2026: Tony announced Ootle transfers and XTM bridging on December 1. The live /napi/version endpoint reports commit 6a342a79885a8b5564cd3fd1d4c605d88c988e07, whose documentation configures Ootle mainnet through indexer-a.ootle.tari.com. The landing page still emphasizes Tari L1. Encrypted backup and password are required for recovery; Telegram/email login alone cannot restore Tari keys. XTM burns are irreversible and require 785 L1 confirmations (about 26 hours). This is a genuine documentation walkthrough of that deployed revision, not wallet or transaction testing.",
+      "showcase": {
+        "label": "Mainnet \u00b7 Backup required \u00b7 Irreversible XTM burns",
+        "summary": "Manage Ootle TARI and Tari L1 XTM in a multi-network wallet with locally held recovery keys.",
+        "url": "https://outruna.top"
+      },
+      "deploymentEvidence": {
+        "url": "https://outruna.top/napi/version",
+        "observedAt": "2026-12-02T14:11:38.925718+00:00",
+        "detail": "Live endpoint identifies commit 6a342a79885a8b5564cd3fd1d4c605d88c988e07. Creator announced Ootle launch; the exact deployed revision documents OotleAccount mainnet and indexer-a.ootle.tari.com. No wallet or transaction operated."
+      }
     }
   ]
 }
