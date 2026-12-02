@@ -30,6 +30,7 @@
     "node": ">=20"
   },
   "overrides": {
-    "zod": "$zod"
+    "zod": "$zod",
+    "ws": "8.23.1"
   }
 }
