@@ -107,7 +107,7 @@
         "image": "https://lobby.tari.com/previews/community/resource-fungible-tokens-20261117.jpg",
         "source": "Docs walkthrough"
       },
-      "lastAttemptAt": "2026-11-27T19:23:35.345Z"
+      "lastAttemptAt": "2026-12-02T15:55:46.543Z"
     },
     {
       "id": "tari-ootle:learn:run-validator",
@@ -152,7 +152,7 @@
         "image": "https://lobby.tari.com/previews/community/resource-run-validator-20261117.jpg",
         "source": "Docs walkthrough"
       },
-      "lastAttemptAt": "2026-11-27T19:23:35.345Z"
+      "lastAttemptAt": "2026-12-02T15:55:46.543Z"
     },
     {
       "id": "tari-ootle:learn:validator-networking",
@@ -197,7 +197,7 @@
         "image": "https://lobby.tari.com/previews/community/resource-validator-networking-20261117.jpg",
         "source": "Docs walkthrough"
       },
-      "lastAttemptAt": "2026-11-27T19:23:35.345Z"
+      "lastAttemptAt": "2026-12-02T15:55:46.543Z"
     },
     {
       "id": "tari-ootle:learn:validator-operations",
@@ -242,7 +242,7 @@
         "image": "https://lobby.tari.com/previews/community/resource-validator-operations-20261117.jpg",
         "source": "Docs walkthrough"
       },
-      "lastAttemptAt": "2026-11-27T19:23:35.345Z"
+      "lastAttemptAt": "2026-12-02T15:55:46.543Z"
     },
     {
       "id": "tari-ootle:component:tari-cipherseed",
@@ -3791,7 +3791,8 @@
         "image": "https://ootle-lobby-preview.vercel.app/previews/community/resource-taritalk-wallet-operations-faq-20261102-bbdcedb909.png",
         "source": "Docs walkthrough"
       },
-      "publicOriginalPostStatus": "No separate public sharing post established; the public article remains the discovery source."
+      "publicOriginalPostStatus": "No separate public sharing post established; the public article remains the discovery source.",
+      "lastAttemptAt": "2026-12-02T15:55:46.543Z"
     },
     {
       "id": "tari-ootle:learn:veinpool",
@@ -4058,7 +4059,7 @@
         "image": "https://ootle-lobby-preview.vercel.app/previews/community/resource-cw-tari-ootle-wallet-20261102-c7b9334a25.png",
         "source": "Docs walkthrough"
       },
-      "lastAttemptAt": "2026-11-27T19:23:35.345Z"
+      "lastAttemptAt": "2026-12-02T15:55:46.543Z"
     },
     {
       "id": "tari-ootle:learn:minotari-cli-release",
