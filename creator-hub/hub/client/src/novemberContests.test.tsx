@@ -6,6 +6,15 @@ import {NOVEMBER_CONTESTS, novemberContestPhase, novemberContestTiming} from './
 import {NovemberContestCards, NovemberContestDetail} from './components/NovemberContests';
 
 describe('November contest routes and closing boundaries', () => {
+  it('keeps announced creator results and their source recording visible after entries close', () => {
+    const creator = NOVEMBER_CONTESTS.find(contest => contest.slug === 'launch-creator')!;
+    const detail = renderToStaticMarkup(<MemoryRouter><NovemberContestDetail contest={creator}/></MemoryRouter>);
+    expect(detail).toContain('Creator Contest results');
+    for (const winner of ['davidj_builds', 'c7b', 'kinichi', 'hannahkrypt', 'terence', 'okz', 'hycorange', 'rajeshmullippa', 'shelley', 'mussadiq_0x']) expect(detail).toContain(`<li>${winner}</li>`);
+    expect(detail).toContain('href="https://community.tari.com/t/ootle-launch-event-creator-contest/503/52"');
+    expect(detail).toContain('resource-creator-results-20261203.mp4');
+    expect(detail).toContain('Payment completion has not been announced.');
+  });
   it('closes each dated contest at its own UTC cutoff, including the clarified bonus cutoff', () => {
     const [mvp, bonus, creator] = NOVEMBER_CONTESTS;
     expect(novemberContestPhase(mvp, new Date('2026-11-01T12:00:00Z'))).toBe('upcoming');
