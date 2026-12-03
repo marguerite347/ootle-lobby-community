@@ -51,6 +51,13 @@
 .november-detail-aside :is(td,th):last-child {text-align:right;padding-left:1rem;}
 .november-forum-help {margin-top:1.5rem;}
 .november-source-note {border-top:1px solid var(--season-line);padding-top:1.25rem;margin-top:2rem;font-size:.875rem;color:var(--season-muted);line-height:1.7;}
+.november-results {margin-top:2rem;padding:1.5rem;border:1px solid var(--season-line);border-radius:1rem;line-height:1.6;overflow-wrap:anywhere;}
+.november-results ul {columns:2;padding-left:1.25rem;}
+.november-results li {break-inside:avoid;}
+.november-results a {display:inline-flex;align-items:center;min-height:44px;}
+.november-results figure {margin:1rem 0 0;max-width:800px;}
+.november-results video {display:block;width:100%;height:auto;border-radius:.75rem;}
+.november-results figcaption {margin-top:.5rem;color:var(--season-muted);}
 .season-resources .november-resources {display:block;}
 .november-resources .resource-feature-copy {padding:1.5rem;}
 .november-resources .resource-feature-copy h2 {font-size:1.75rem;}

@@ -21,7 +21,7 @@ async function fixture(t) {
   const base=`http://127.0.0.1:${server.address().port}`;
   const post=(path,body,h=headers)=>fetch(base+'/api/calendar/'+path,{method:'POST',headers:h,body:JSON.stringify(body)});
   const issue=async(clientId=randomUUID())=>{const r=await post('options',{clientId});assert.equal(r.status,200);return (await r.json()).options;};
-  return {db,store,app,base,post,issue,advance:ms=>clock=new Date(+clock+ms)};
+  return {db,store,app,base,post,issue,now:()=>clock,advance:ms=>clock=new Date(+clock+ms)};
 }
 test('durable choices are separate from observed and active feeds; retries, download prefetch and QA are excluded',async t=>{
   const f=await fixture(t),clientId=randomUUID(),o=await f.issue(clientId);
@@ -51,7 +51,7 @@ test('durable choices are separate from observed and active feeds; retries, down
   assert.equal((await f.store.report()).totals.clicks,0);assert.equal((await f.store.report()).totals.estimated_active_subscriptions,0);
   await f.db.query('UPDATE lobby_calendar.links SET excluded=false');f.advance(15*86400000);
   assert.equal((await f.store.report()).totals.estimated_active_subscriptions,0,'stale subscriptions age out');
-  assert.equal((await createCalendarMetricsStore(f.db).report()).totals.clicks,1,'a new store reads persisted activity');
+  assert.equal((await createCalendarMetricsStore(f.db,{now:f.now}).report()).totals.clicks,1,'a new store reads persisted activity');
 });
 test('CSRF, invalid tokens, opt-out, public reporting and bounded issuance',async t=>{
   const f=await fixture(t);

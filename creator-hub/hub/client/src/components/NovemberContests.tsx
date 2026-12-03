@@ -4,6 +4,9 @@ import {webImage} from '../imageVariants';
 import {NOVEMBER_CONTESTS, novemberContestPhase, novemberContestTiming, type NovemberContest} from '../novemberContests';
 import './NovemberContests.css';
 import './ContestHologram.css';
+import resources from '../../../shared/ecosystemResources.json';
+
+const creatorResults = resources.opportunities.find(item => item.id === 'creator-contest-503');
 
 function useContestClock() {
   const [now, setNow] = useState(() => new Date());
@@ -57,6 +60,14 @@ export function NovemberContestDetail({contest}: {contest: NovemberContest}) {
     </header>
     {contest.slug === 'first-to-launch' && <p className="november-cutoff-note">Entries closed November 21 at 11:11:11 UTC. <a href="https://community.tari.com/t/november-bonus-contest-first-to-launch/521/20" target="_blank" rel="noreferrer">Read the organizer’s cutoff clarification</a>.</p>}
     {contest.slug === 'launch-creator' && <p className="november-cutoff-note">The organizer extended submissions to Monday, November 16 at 10 AM EST. <a href="https://community.tari.com/t/ootle-launch-event-creator-contest/503/49" target="_blank" rel="noreferrer">Read the deadline update</a>.</p>}
+    {contest.slug === 'launch-creator' && creatorResults?.results && <section className="november-results" aria-labelledby="creator-results-title">
+      <h2 id="creator-results-title">Creator Contest results</h2>
+      <p>Announced December 2, 2026 by kinkajou.</p>
+      <ul>{creatorResults.results.winners.map(name => <li key={name}>{name}</li>)}</ul>
+      <p>{creatorResults.results.payoutNote}</p>
+      <a href={creatorResults.results.sourceUrl} target="_blank" rel="noreferrer">Original results post</a>
+      <figure><video controls muted playsInline preload="none" src={creatorResults.preview.video} poster={creatorResults.preview.image} aria-label="Tari Creator Contest results recording"/><figcaption>Announcement</figcaption></figure>
+    </section>}
     <div className="november-detail-body">
       <section aria-labelledby="november-entry-title"><h2 id="november-entry-title">{closed ? 'How entries worked' : 'How to enter'}</h2><ol>{contest.steps.map(step => <li key={step}>{step}</li>)}</ol>
         <p className="november-forum-help">New to the forum? <a href="https://community.tari.com/signup" target="_blank" rel="noreferrer">Create an account</a>, then reply in the contest thread.</p>
