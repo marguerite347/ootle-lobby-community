@@ -29,7 +29,7 @@ export default function Detail() {
   if (!r) return <Spinner />;
 
   const reviewedNetwork = networkStatus.entries.find(entry => entry.ref === r.id);
-  const networkLabel = reviewedNetwork ? ({mainnet:'Ootle mainnet',testnet:'Esmeralda testnet',both:'Ootle mainnet / Esmeralda testnet',unconfirmed:'Unconfirmed'})[reviewedNetwork.state] : r.network;
+  const networkLabel = /^off-chain\b/i.test(r.network || '') ? r.network : reviewedNetwork ? ({mainnet:'Ootle mainnet',testnet:'Esmeralda testnet',both:'Ootle mainnet / Esmeralda testnet',unconfirmed:'Unconfirmed'})[reviewedNetwork.state] : r.network;
   const sourceDiscussion = r.discussionLinks?.find(post => post.url === r.sourceUrl);
   const links: [string, string | null][] = [
     [r.demoUrl ? 'Website / demo' : sourceDiscussion ? `Discussion · ${sourceDiscussion.platform}` : 'Source reference', r.demoUrl || r.sourceUrl],
