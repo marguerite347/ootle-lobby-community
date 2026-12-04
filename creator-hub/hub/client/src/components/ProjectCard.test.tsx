@@ -1,7 +1,7 @@
 import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
 import {describe,it,expect} from 'vitest';
-import {ResourceCardMedia} from '../ui';
+import {ResourceCardMedia,EcosystemBadge} from '../ui';
 import ProjectCard from './ProjectCard';
 import ContestProjectMetrics from './ContestProjectMetrics';
 import {ContestGallery} from './ContestGallery';
@@ -40,4 +40,10 @@ it('separates authored purpose and visible status from complete disclosure witho
  const details=html.slice(detailsStart);
  expect(details).toContain('Scalar math is not constant-time.');expect(details).toContain('October 8');expect(details).toContain('Recorded October 10');
  expect(html.slice(0,detailsStart)).not.toContain('Scalar math');expect(html).toContain('loading="lazy"');expect(html).toContain('Creator’s post');
+});
+
+it('keeps an explicitly off-chain project outside Tari L1 and Ootle network badges',()=>{
+ const html=renderToStaticMarkup(<EcosystemBadge r={{ecosystem:'tari',native:true,network:'off-chain'}}/>);
+ expect(html).toContain('Off-chain');expect(html).not.toContain('Tari L1');
+ expect(renderToStaticMarkup(<EcosystemBadge r={{ecosystem:'tari',native:true}}/>)).toContain('Tari L1');
 });

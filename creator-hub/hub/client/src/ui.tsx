@@ -60,8 +60,8 @@ export function StarButton({ kind, id, initialStars, onChange }: { kind: 'resour
   );
 }
 
-export function EcosystemBadge({ r }: { r: Pick<Resource,'ecosystem'|'native'> }) {
-  const label = ecoLabel(r.ecosystem);
+export function EcosystemBadge({ r }: { r: Pick<Resource,'ecosystem'|'native'> & {network?:string|null} }) {
+  const label = /^off-chain\b/i.test(r.network || '') ? 'Off-chain' : ecoLabel(r.ecosystem);
   return <span className={`badge dot ${r.native ? 'native' : 'ext'}`}>{label}</span>;
 }
 
@@ -109,7 +109,7 @@ function hueOf(id: string) { let h = 0; for (let i = 0; i < id.length; i++) h = 
 // Lightweight media thumbnail for grid cards: real source image/poster, an actual
 // muted looping clip while visible when one exists (e.g. a live app-webpage capture), or
 // a styled animated placeholder. Never a fabricated screenshot.
-export type CardMediaResource = Pick<Resource,'id'|'ecosystem'|'native'|'title'|'preview'> & {popularity?:Resource['popularity']};
+export type CardMediaResource = Pick<Resource,'id'|'ecosystem'|'native'|'title'|'preview'> & {popularity?:Resource['popularity'];network?:string|null};
 export function ResourceCardMedia({ r, className, metrics, interactive = true, showControls = false, showEcosystem = true }: { r: CardMediaResource; className?: string; metrics?: ReactNode; interactive?: boolean; showControls?: boolean; showEcosystem?: boolean }) {
   const [failed, setFailed] = useState(false);
   const [hover, setHover] = useState(false);
