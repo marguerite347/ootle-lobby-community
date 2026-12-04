@@ -1013,6 +1013,13 @@
       "checkedAt": "2026-12-04T14:20:22.209871+00:00",
       "evidenceUrl": "https://community.tari.com/t/ootle-lobby-a-home-for-community-projects-and-builders-would-you-use-it/443/8",
       "evidence": "Creator explicitly identifies this as a standalone off-chain browser game without Ootle contracts or Tari assets. No Ootle mainnet or testnet deployment is claimed; it remains outside the live-network lists."
+    },
+    {
+      "ref": "tari-ootle:component:ootle-steam-kit",
+      "state": "unconfirmed",
+      "checkedAt": "2026-12-04T14:59:10.488332+00:00",
+      "evidenceUrl": "https://ootle.sbox.trading/",
+      "evidence": "December 4: public page text claims a Tari Layer 2 mainnet DApp, but does not expose a current deployment identifier or receipt. Retained repository README remains at d54da665 and prior guide evidence was Esmeralda. Keep outside confirmed network groups pending deployment evidence."
     }
   ]
 }

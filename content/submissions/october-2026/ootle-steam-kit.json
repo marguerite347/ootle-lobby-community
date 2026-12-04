@@ -1,9 +1,9 @@
 {
   "slug": "ootle-steam-kit",
   "title": "Ootle Steam Kit",
-  "summary": "Steam-linked Ootle integration kit with wallet, trading, games and prediction modules. November 5 public guide: Games, Trade and Predict are disabled before Steam sign-in. The site currently watches deliveries and settles holds itself; template-enforced trade escrow is a future destination. On Esmeralda, the site escrow signs the on-chain leg, with in-wallet signing described as planned for mainnet. Stealth hides amounts but not the account; voucher deposits and fees remain public. MIT source revision d54da665 remains unchanged and supports optional wallet-daemon integration and local ledger mode. The October 29 recording remains a Docs walkthrough of the settlement guide, not a completed trade or payment. No Steam login, wallet action or gameplay was performed. November 2 organizer notice records the Esmeralda reset; historical screenshots and footage retain their original dates.",
-  "cardSummary": "Explore Steam-linked wallet, trading and game modules with private testnet payments and an operator-managed settlement flow.",
-  "cardStatus": "Alpha · Testnet · Steam account",
+  "summary": "December 4, 2026: The public sbox.trading page now describes a Tari Layer 2 mainnet DApp with a browser wallet, sealed escrow, card battles and predictions. The accessible page text does not identify a current deployed template or transaction, while the retained repository README remains at d54da665. Current network status is unconfirmed; the site claim alone does not establish mainnet deployment. The November 5 guide described Steam sign-in, operator-managed settlement on Esmeralda and in-wallet signing planned for mainnet. That guide also noted that stealth hides amounts, not the account, while voucher deposits and fees remain public. Those are historical observations. MIT source supports optional wallet-daemon integration and local ledger mode. The October 29 recording is an archived Docs walkthrough of that settlement guide, not current mainnet footage or a completed trade. No Steam login, wallet action, third-party code or gameplay was performed.",
+  "cardSummary": "Explore Steam-linked wallet, trading, card-game and prediction modules through the integration kit and public project guide.",
+  "cardStatus": "Integration kit · Network unconfirmed · Steam account",
   "creator": "iGaming",
   "sourceUrl": "https://community.tari.com/t/october-build-contest-thread-spooky-secrets/396/30",
   "publishedAt": "2026-10-26T19:06:41.496Z",
