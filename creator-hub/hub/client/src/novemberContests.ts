@@ -9,7 +9,7 @@ export type NovemberContest = {
 export const NOVEMBER_CONTESTS: NovemberContest[] = [
   {
     slug: 'november-mvp', category: 'Build contest', title: 'Build an', accent: 'MVP.',
-    description: 'Make something people can use. Build on past contest projects and take the idea further.',
+    description: 'Explore the submitted prototypes. Entries are closed and judging is in progress.',
     prize: '1,750,000 XTM', prizeNote: '1st 1M · 2nd 500K · 3rd 250K XTM',
     deadline: 'Closes Dec 1 · 00:00 UTC', closesAt: '2026-12-01T00:00:00Z', opensAt: '2026-11-01T13:23:11Z',
     threadUrl: LISTING_CONTESTS['november-2026'].forumUrl, action: 'Enter your MVP',
@@ -22,7 +22,7 @@ export const NOVEMBER_CONTESTS: NovemberContest[] = [
   },
   {
     slug: 'first-to-launch', category: 'Mainnet bonus', title: 'First to', accent: 'launch.',
-    description: 'Already entered a build contest? Be among the first 20 to bring your entry to mainnet.',
+    description: 'Meet the sixteen winners announced by Fox and read the official collection instructions.',
     prize: '100,000 XTM each', prizeNote: 'First 20 qualifying launches',
     // Organizer clarification: topic521 post20 confirms November21, 11:11:11 UTC.
     deadline: 'Closed Nov 21 · 11:11:11 UTC', closesAt: '2026-11-21T11:11:11Z', opensAt: null,

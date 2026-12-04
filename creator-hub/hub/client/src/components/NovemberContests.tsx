@@ -6,7 +6,7 @@ import './NovemberContests.css';
 import './ContestHologram.css';
 import resources from '../../../shared/ecosystemResources.json';
 
-const creatorResults = resources.opportunities.find(item => item.id === 'creator-contest-503');
+const contestResources = {'launch-creator':'creator-contest-503', 'first-to-launch':'november-first-launch', 'november-mvp':'november-mvp'};
 
 function useContestClock() {
   const [now, setNow] = useState(() => new Date());
@@ -50,6 +50,8 @@ export function NovemberContestCards() {
 export function NovemberContestDetail({contest}: {contest: NovemberContest}) {
   const now = useContestClock();
   const closed = novemberContestPhase(contest, now) === 'closed';
+  const update = resources.opportunities.find(item => item.id === contestResources[contest.slug as keyof typeof contestResources]);
+  const results = update && 'results' in update ? update.results : null;
   return <article className="november-detail">
     <div className="november-detail-navigation"><Link className="november-back" to="/#contests">All contests</Link><Link to={`/#${contest.slug === 'launch-creator' ? 'creator-submissions' : `${contest.slug}-submissions`}`}>View submissions</Link></div>
     <header className="november-detail-heading">
@@ -60,13 +62,19 @@ export function NovemberContestDetail({contest}: {contest: NovemberContest}) {
     </header>
     {contest.slug === 'first-to-launch' && <p className="november-cutoff-note">Entries closed November 21 at 11:11:11 UTC. <a href="https://community.tari.com/t/november-bonus-contest-first-to-launch/521/20" target="_blank" rel="noreferrer">Read the organizer’s cutoff clarification</a>.</p>}
     {contest.slug === 'launch-creator' && <p className="november-cutoff-note">The organizer extended submissions to Monday, November 16 at 10 AM EST. <a href="https://community.tari.com/t/ootle-launch-event-creator-contest/503/49" target="_blank" rel="noreferrer">Read the deadline update</a>.</p>}
-    {contest.slug === 'launch-creator' && creatorResults?.results && <section className="november-results" aria-labelledby="creator-results-title">
-      <h2 id="creator-results-title">Creator Contest results</h2>
-      <p>Announced December 2, 2026 by kinkajou.</p>
-      <ul>{creatorResults.results.winners.map(name => <li key={name}>{name}</li>)}</ul>
-      <p>{creatorResults.results.payoutNote}</p>
-      <a href={creatorResults.results.sourceUrl} target="_blank" rel="noreferrer">Original results post</a>
-      <figure><video controls muted playsInline preload="none" src={creatorResults.preview.video} poster={creatorResults.preview.image} aria-label="Tari Creator Contest results recording"/><figcaption>Announcement</figcaption></figure>
+    {results && update && <section className="november-results" aria-labelledby="contest-results-title">
+      <h2 id="contest-results-title">{contest.slug === 'first-to-launch' ? 'First to Launch results' : 'Creator Contest results'}</h2>
+      <p>{contest.slug === 'first-to-launch' ? 'Announced December 4, 2026 by Fox.' : 'Announced December 2, 2026 by kinkajou.'}</p>
+      <ul>{results.winners.map(name => <li key={name}>{name}</li>)}</ul>
+      <p>{results.payoutNote}</p>
+      <a href={results.sourceUrl} target="_blank" rel="noreferrer">Original results post</a>
+      <figure><video controls muted playsInline preload="none" src={update.preview.video} poster={update.preview.image} aria-label={`${update.title} results recording`}/><figcaption>Announcement</figcaption></figure>
+    </section>}
+    {contest.slug === 'november-mvp' && update && <section className="november-results" aria-labelledby="mvp-judging-title">
+      <h2 id="mvp-judging-title">Judging in progress</h2>
+      <p>On December 4, Fox said results were expected after the coming Tari Show. An announcement date has not been confirmed.</p>
+      <a href={update.sourceUrl} target="_blank" rel="noreferrer">Original judging update</a>
+      <figure><video controls muted playsInline preload="none" src={update.preview.video} poster={update.preview.image} aria-label="November MVP judging update recording"/><figcaption>Announcement</figcaption></figure>
     </section>}
     <div className="november-detail-body">
       <section aria-labelledby="november-entry-title"><h2 id="november-entry-title">{closed ? 'How entries worked' : 'How to enter'}</h2><ol>{contest.steps.map(step => <li key={step}>{step}</li>)}</ol>
@@ -78,6 +86,6 @@ export function NovemberContestDetail({contest}: {contest: NovemberContest}) {
         {contest.slug === 'launch-creator' && <><h2>What earns points?</h2><table aria-label="Creator contest points by platform and format"><thead><tr><th scope="col">Format</th><th scope="col">Points</th></tr></thead><tbody><tr><td>YouTube long-form</td><td>30</td></tr><tr><td>YouTube Shorts</td><td>15</td></tr><tr><td>Reddit, Medium or eligible blog</td><td>10</td></tr><tr><td>Bluesky short-form</td><td>3</td></tr></tbody></table><p>For the blog tier, use your own established blog or a dedicated Tari site. Otherwise, publish long-form on Reddit or Medium.</p><p>Memes and graphics qualify as short-form. X alone earns no points; there is no speed bonus.</p></>}
       </aside>
     </div>
-    <p className="november-source-note">{contest.slug === 'launch-creator' ? 'Deadline updated November 12, 2026.' : contest.slug === 'first-to-launch' ? 'Cutoff checked November 25, 2026.' : 'Checked November 2, 2026.'} <a href={contest.threadUrl} target="_blank" rel="noreferrer">Official organizer rules</a> govern eligibility, judging and rewards.</p>
+    <p className="november-source-note">{contest.slug === 'launch-creator' ? 'Deadline updated November 12, 2026.' : contest.slug === 'first-to-launch' ? 'Results checked December 4, 2026.' : 'Judging update checked December 4, 2026.'} <a href={contest.threadUrl} target="_blank" rel="noreferrer">Official organizer rules</a> govern eligibility, judging and rewards.</p>
   </article>;
 }
