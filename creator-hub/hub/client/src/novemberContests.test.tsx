@@ -15,6 +15,20 @@ describe('November contest routes and closing boundaries', () => {
     expect(detail).toContain('resource-creator-results-20261203.mp4');
     expect(detail).toContain('Payment completion has not been announced.');
   });
+  it('keeps the bonus results separate from pending MVP judging', () => {
+    const bonus = renderToStaticMarkup(<MemoryRouter><NovemberContestDetail contest={NOVEMBER_CONTESTS[1]}/></MemoryRouter>);
+    expect(bonus).toContain('First to Launch results');
+    expect(bonus).toContain('<li>Og.boy</li>');
+    expect(bonus).toContain('<li>geniusendy</li>');
+    expect(bonus).toContain('https://community.tari.com/t/november-bonus-contest-first-to-launch/521/29');
+    expect(bonus).toContain('resource-first-launch-results-20261204.mp4');
+    expect(bonus).not.toContain('Creator Contest results');
+    const mvp = renderToStaticMarkup(<MemoryRouter><NovemberContestDetail contest={NOVEMBER_CONTESTS[0]}/></MemoryRouter>);
+    expect(mvp).toContain('Judging in progress');
+    expect(mvp).toContain('An announcement date has not been confirmed.');
+    expect(mvp).toContain('https://community.tari.com/t/november-build-contest-thread-mvp/520/75');
+    expect(mvp).not.toContain('Original results post');
+  });
   it('closes each dated contest at its own UTC cutoff, including the clarified bonus cutoff', () => {
     const [mvp, bonus, creator] = NOVEMBER_CONTESTS;
     expect(novemberContestPhase(mvp, new Date('2026-11-01T12:00:00Z'))).toBe('upcoming');
