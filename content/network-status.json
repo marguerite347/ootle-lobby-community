@@ -1006,6 +1006,13 @@
         "observedAt": "2026-12-02T14:11:38.925718+00:00",
         "detail": "Live endpoint identifies commit 6a342a79885a8b5564cd3fd1d4c605d88c988e07. Creator announced Ootle launch; the exact deployed revision documents OotleAccount mainnet and indexer-a.ootle.tari.com. No wallet or transaction operated."
       }
+    },
+    {
+      "ref": "tari:component:shard-shift",
+      "state": "unconfirmed",
+      "checkedAt": "2026-12-04T14:20:22.209871+00:00",
+      "evidenceUrl": "https://community.tari.com/t/ootle-lobby-a-home-for-community-projects-and-builders-would-you-use-it/443/8",
+      "evidence": "Creator explicitly identifies this as a standalone off-chain browser game without Ootle contracts or Tari assets. No Ootle mainnet or testnet deployment is claimed; it remains outside the live-network lists."
     }
   ]
 }

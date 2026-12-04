@@ -1,0 +1,42 @@
+{
+  "slug": "shard-shift",
+  "title": "Shard Shift",
+  "creator": "Phathai",
+  "summary": "A mobile-first puzzle prototype with four sectors, collectible energy shards, hazards, and touch or keyboard controls. The creator explicitly describes a standalone browser game without Ootle contracts, Tari assets or on-chain gameplay. December 4, 2026: the creator post, public README and hosted page text were reviewed. The source recording shows the creator announcement with scripts and downloads disabled. The game was not executed; the creator’s automated-test claim was not rerun. No repository license was identified in the available metadata.",
+  "sourceUrl": "https://community.tari.com/t/ootle-lobby-a-home-for-community-projects-and-builders-would-you-use-it/443/8",
+  "sourceLabel": "Original post",
+  "repoUrl": "https://github.com/idzaer1234-crypto/shard-shift",
+  "publishedAt": "2026-12-03T15:18:41.470Z",
+  "publicationLabel": "Shared by creator",
+  "publicationBasis": "Date of the creator’s public Lobby submission.",
+  "publicationUrl": "https://community.tari.com/t/ootle-lobby-a-home-for-community-projects-and-builders-would-you-use-it/443/8",
+  "ecosystem": "tari",
+  "technologies": [
+    {
+      "label": "Browser puzzle",
+      "sourceUrl": "https://community.tari.com/t/ootle-lobby-a-home-for-community-projects-and-builders-would-you-use-it/443/8"
+    }
+  ],
+  "forum": {
+    "url": "https://community.tari.com/t/ootle-lobby-a-home-for-community-projects-and-builders-would-you-use-it/443/8",
+    "topicId": 443,
+    "postNumber": 8,
+    "scope": "replies"
+  },
+  "resourceIds": [
+    "tari:component:shard-shift"
+  ],
+  "section": "community",
+  "media": {
+    "image": "/previews/community/resource-shard-shift-20261204.jpg",
+    "video": "/previews/community/resource-shard-shift-20261204.mp4",
+    "label": "Announcement",
+    "sourceUrl": "https://community.tari.com/t/ootle-lobby-a-home-for-community-projects-and-builders-would-you-use-it/443/8",
+    "capturedAt": "2026-12-04T14:18:57.782Z",
+    "reviewedAt": "2026-12-04T14:20:22.209871+00:00",
+    "sha256": "5369390575030f38c2daaeac9b9bb3412666441a2a15ef3ab55082d0e874e5d1"
+  },
+  "demoUrl": "https://idzaer1234-crypto.github.io/shard-shift/",
+  "cardSummary": "Collect energy shards, avoid hazards and reach each beacon in a four-sector browser puzzle with touch and keyboard controls.",
+  "cardStatus": "Browser game · Off-chain"
+}
