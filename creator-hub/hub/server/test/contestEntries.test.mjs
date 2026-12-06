@@ -27,7 +27,7 @@ test('late entries keep distinct submissions, shared creators and follow-up prov
  assert.equal(new Set(contestCreators.map(creator => creator.id)).size, contestCreators.length);
  assert.deepEqual(records.find(record => record.contest.slug === 'wunschswap').contest.updates.map(update => update.postNumber), [23, 26, 34, 38]);
  assert.deepEqual(records.find(record => record.contest.slug === 'ootle-surveys').contest.updates.map(update => update.postNumber), [22, 28]);
- assert.equal(records.find(record => record.contest.slug === 'outruna').network, 'Tari Mainnet and EVM (submission-reported)');
+ assert.equal(records.find(record => record.contest.slug === 'outruna').network, 'Ootle mainnet (TARI) · Tari L1 mainnet (XTM)');
  assert.match(records.find(record => record.contest.slug === 'threshold-bounties').contest.notes, /historical proof archive/);
 });
 
