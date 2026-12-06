@@ -1,6 +1,6 @@
 {
   "network": "mainnet",
-  "checkedAt": "2026-12-02T14:08:23.597Z",
+  "checkedAt": "2026-12-06T14:06:28.001Z",
   "sources": [
     "https://indexer-a.ootle.tari.com/templates/catalogue?limit=100",
     "https://indexer-b.ootle.tari.com/templates/catalogue?limit=100"
@@ -212,6 +212,15 @@
       "binaryHash": "df891e41446a97daf3f709cc52526bef6a167b3cc21c4196ed72ec56b5e2bc54",
       "authorPublicKey": "66fb73201ee4eb423cf5e5c1c31e6520c576f1e6d1041e72ccd026593025e354",
       "project": "Signal Desk"
+    },
+    {
+      "name": "TariStableCoin",
+      "address": "6603135148ef048e2ea0432fcd7b8e08708241b911951b91811d5f226c0ac9a8",
+      "epoch": 40058,
+      "kind": "community",
+      "binaryHash": "f45134016e3fc1e3436c86c353a23a0a6cdf54e4977d0a3fdcc2774fd212ba1a",
+      "authorPublicKey": "6ccf43b20115de8c4094ae14c3bec8679c240e740b5d17866ffd3c42eb642c57",
+      "project": "Community template"
     },
     {
       "name": "SealedBidAuction",
