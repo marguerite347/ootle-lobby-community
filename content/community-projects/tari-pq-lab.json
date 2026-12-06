@@ -1,0 +1,42 @@
+{
+  "slug": "tari-pq-lab",
+  "title": "Tari PQ Lab",
+  "creator": "ivan / mcg978",
+  "summary": "December 6, 2026: ivan shared mcg978’s Tari PQ Lab, signature-size and timing experiments plus hybrid-kernel and Ootle authorization prototypes. README and fork-change notes at 0253c6f47861670610b71ba8d85154b37eb83dc8 describe draft RFC-0206 and separate pq-migration branches for Tari L1 and Ootle. Activation is explicitly unscheduled; no public mainnet or testnet deployment is established. Benchmark, test and audit results are the author’s reports. The source notes that Pedersen commitments and Bulletproofs+ remain ECC-dependent, with several script, key-recovery and commitment mechanisms still prototypes or awaiting fork integration. This listing does not establish quantum protection for deployed Tari networks. No explicit repository license was found. The clip is a genuine README walkthrough with scripts and downloads disabled; no repository was cloned or executed.",
+  "sourceUrl": "https://community.tari.com/t/842/12",
+  "sourceLabel": "Original post",
+  "publishedAt": "2026-12-06T00:53:36.340Z",
+  "publicationLabel": "Shared by creator",
+  "publicationBasis": "Date of the team’s public announcement.",
+  "publicationUrl": "https://community.tari.com/t/842/12",
+  "ecosystem": "tari-ootle",
+  "technologies": [
+    {
+      "label": "Rust · Hybrid signatures",
+      "sourceUrl": "https://github.com/mcg978/tari-pq-lab"
+    }
+  ],
+  "forum": {
+    "url": "https://community.tari.com/t/842/12",
+    "topicId": 842,
+    "postNumber": 12,
+    "scope": "replies"
+  },
+  "resourceIds": [
+    "tari-ootle:component:tari-pq-lab"
+  ],
+  "section": "community",
+  "media": {
+    "image": "/previews/community/resource-tari-pq-lab-20261206.jpg",
+    "video": "/previews/community/resource-tari-pq-lab-20261206.mp4",
+    "label": "Docs walkthrough",
+    "sourceUrl": "https://github.com/mcg978/tari-pq-lab/tree/0253c6f47861670610b71ba8d85154b37eb83dc8",
+    "capturedAt": "2026-12-06T15:19:04.684Z",
+    "reviewedAt": "2026-12-06T15:19:59.617157+00:00",
+    "sha256": "b38aa04f7fd5a77645584f1377c30a3f8cee78be635b2de4bfbb6dc1f2c81bed"
+  },
+  "demoUrl": null,
+  "cardSummary": "Explore hybrid-signature prototypes and migration-cost experiments for Tari L1 and Ootle, with source and a draft proposal.",
+  "cardStatus": "Source code · Research prototype",
+  "repoUrl": "https://github.com/mcg978/tari-pq-lab"
+}

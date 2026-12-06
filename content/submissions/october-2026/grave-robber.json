@@ -1,9 +1,9 @@
 {
   "slug": "grave-robber",
   "title": "Grave Robber",
-  "summary": "Browser sandbox pairing a 2D catacomb explorer with a crypt-riddle ledger. November 5 review: the public page loads with a demo address, four sample crypts and a simulated balance; the Crypt Ledger and privacy explanation remain reachable. MIT source revision a20bccb is unchanged with no published releases. Creator documentation describes a separate Sapient wallet flow, but this review did not connect a wallet, create a crypt or claim a bounty. The retained October recording demonstrates the sandbox only. The original Reddit announcement remains removed by Reddit filters; its permalink, creator forum submissions and earlier evidence are preserved.",
-  "cardSummary": "Explore candlelit catacombs and inspect crypt riddles in a browser sandbox with a simulated bounty ledger.",
-  "cardStatus": "Sandbox game · Testnet prototype",
+  "summary": "December 6, 2026: Current hosted text describes a catacomb riddle game and claims Ootle mainnet, but also instructs depositing testnet TARI. README at 0d0a3474e407ded34ba7c2ba797d8730553f4f19 describes a sandbox simulator and Sapient wallet flow. The creator-linked November14 receipt 7710a21d4b9f5b047fb270bab38b58ba515a1352dc7957db3ebdd56c61592a23 is a committed mainnet stealth transfer (network byte0), with zero application instructions and events; it does not independently establish the game\u2019s deployment or hashlock behavior. Network classification remains unconfirmed. Wallet actions and deposits may spend funds. MIT source, no published releases. The current clip is a README walkthrough with scripts and downloads disabled. Earlier October sandbox footage remains in the capture history and is not evidence of the current wallet path. No wallet, deposit, claim or third-party code was operated.",
+  "cardSummary": "Explore a catacomb game pairing riddle bounties with a sandbox mode and a Sapient wallet flow.",
+  "cardStatus": "Browser game \u00b7 Sandbox mode",
   "creator": "r4id3n",
   "sourceUrl": "https://community.tari.com/t/october-build-contest-thread-spooky-secrets/396/18",
   "publishedAt": "2026-10-21T14:40:06.418Z",
@@ -14,17 +14,17 @@
   "ecosystem": "tari-ootle",
   "technologies": [
     {
-      "label": "React · TypeScript · MIT",
+      "label": "React \u00b7 TypeScript \u00b7 MIT",
       "sourceUrl": "https://github.com/grzdev/grave-robber"
     }
   ],
   "recording": {
-    "url": "https://ootle-lobby-preview.vercel.app/previews/community/resource-grave-robber-20261024.mp4",
-    "posterUrl": "https://ootle-lobby-preview.vercel.app/previews/community/resource-grave-robber-20261024.png",
-    "capturedAt": "2026-10-24T14:19:18.812Z",
-    "sourceRevision": "a20bccb14085b9bbd6c6a1c89dcbffd6b7f34599",
-    "kind": "public-page",
-    "credit": "App demo"
+    "url": "https://lobby.tari.com/previews/community/resource-grave-robber-20261206.mp4",
+    "posterUrl": "https://lobby.tari.com/previews/community/resource-grave-robber-20261206.jpg",
+    "capturedAt": "2026-12-06T15:26:24.876Z",
+    "sourceRevision": "0d0a3474e407ded34ba7c2ba797d8730553f4f19",
+    "kind": "walkthrough",
+    "credit": "Docs walkthrough"
   },
   "discussionLinks": [
     {
@@ -33,15 +33,27 @@
     },
     {
       "url": "https://www.reddit.com/r/tari/s/Z9ZhhA4BZ2",
-      "platform": "Reddit · r/tari"
+      "platform": "Reddit \u00b7 r/tari"
     },
     {
       "url": "https://www.reddit.com/r/tari/comments/1xbopnt/i_built_grave_robber_a_2d_gothic_crypt_heist_on/",
-      "platform": "Reddit · r/tari"
+      "platform": "Reddit \u00b7 r/tari"
     },
     {
       "url": "https://community.tari.com/t/october-build-contest-thread-spooky-secrets/396/44",
       "platform": "Testnet reset notice"
+    },
+    {
+      "url": "https://community.tari.com/t/521/4",
+      "platform": "Creator mainnet announcement"
+    },
+    {
+      "url": "https://community.tari.com/t/521/15",
+      "platform": "Creator receipt update"
+    },
+    {
+      "url": "https://explorer.tari.mw/tx/7710a21d4b9f5b047fb270bab38b58ba515a1352dc7957db3ebdd56c61592a23",
+      "platform": "Mainnet transfer receipt"
     }
   ],
   "resourceIds": [

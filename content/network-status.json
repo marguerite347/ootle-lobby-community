@@ -174,15 +174,14 @@
     {
       "ref": "tari-ootle:component:grave-robber",
       "state": "unconfirmed",
-      "checkedAt": "2026-11-30T14:56:56.114772+00:00",
+      "checkedAt": "2026-12-06T15:27:33.211619+00:00",
       "evidenceUrl": "https://grave-robber.netlify.app/",
-      "evidence": "November 30 hosted text claims Ootle mainnet but also instructs deposits of testnet TARI. Existing held submissions remain unresolved; this conflicting landing text does not establish a mainnet deployment. No wallet or game action was performed.",
+      "evidence": "December 6, 2026: Current hosted text describes a catacomb riddle game and claims Ootle mainnet, but also instructs depositing testnet TARI. README at 0d0a3474e407ded34ba7c2ba797d8730553f4f19 describes a sandbox simulator and Sapient wallet flow. The creator-linked November14 receipt 7710a21d4b9f5b047fb270bab38b58ba515a1352dc7957db3ebdd56c61592a23 is a committed mainnet stealth transfer (network byte0), with zero application instructions and events; it does not independently establish the game\u2019s deployment or hashlock behavior. Network classification remains unconfirmed. Wallet actions and deposits may spend funds. MIT source, no published releases. The current clip is a README walkthrough with scripts and downloads disabled. Earlier October sandbox footage remains in the capture history and is not evidence of the current wallet path. No wallet, deposit, claim or third-party code was operated.",
       "showcase": {
         "url": "https://grave-robber.netlify.app/",
-        "label": "Sandbox game",
-        "summary": "Explore a 2D crypt, solve riddles and collect simulated rewards. Play the browser sandbox without a wallet."
-      },
-      "mainnetPlan": "The available game is a sandbox; mainnet payouts are unverified."
+        "label": "Browser game \u00b7 Sandbox mode",
+        "summary": "Explore a catacomb game pairing riddle bounties with a sandbox mode and a Sapient wallet flow."
+      }
     },
     {
       "ref": "tari-ootle:component:arkimals",
@@ -1027,6 +1026,13 @@
       "checkedAt": "2026-12-06T14:41:06.440008+00:00",
       "evidenceUrl": "https://community.tari.com/t/844/1",
       "evidence": "Creator announcement and current public site describe Tari L1 XTM bridging to Ethereum wXTM and USDT swaps. No Ootle deployment is established; excluded from Ootle mainnet and testnet groups."
+    },
+    {
+      "ref": "tari-ootle:component:tari-pq-lab",
+      "state": "unconfirmed",
+      "checkedAt": "2026-12-06T15:19:59.617157+00:00",
+      "evidenceUrl": "https://github.com/mcg978/tari-pq-lab/blob/0253c6f47861670610b71ba8d85154b37eb83dc8/docs/FORK_CHANGES.md",
+      "evidence": "Source describes an unscheduled migration proposal and research prototypes. No live Ootle deployment is established; excluded from live mainnet and testnet lists."
     }
   ]
 }
