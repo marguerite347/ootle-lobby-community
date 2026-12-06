@@ -353,6 +353,12 @@
       "repoUrl": "https://github.com/solvetony/outruna",
       "demoUrl": "https://outruna.top",
       "summary": "Manage Ootle TARI and Tari L1 XTM in a multi-network wallet with locally held recovery keys.",
+      "useReviewedDescription": true,
+      "preview": {
+        "image": "/previews/outruna-tari-l1.poster.png",
+        "video": null,
+        "source": "Tari L1 wallet screenshot from the creator’s Tari Community post"
+      },
       "postNumber": 24,
       "postId": 1611,
       "sourceUrl": "https://community.tari.com/t/september-contest-thread/324/24",
@@ -366,6 +372,12 @@
           "summary": "Creator announced Ootle L2 transfers and XTM bridging.",
           "url": "https://community.tari.com/t/tari-faucet-xtm-mainnet/394/2",
           "postNumber": 2
+        },
+        {
+          "publishedAt": "2026-12-06T09:17:42.260Z",
+          "summary": "Creator announced the built-in Tari L1 faucet and shared wallet screenshots.",
+          "url": "https://community.tari.com/t/outruna-an-xtm-and-tari-wallet-with-a-built-in-l1-faucet/849",
+          "postNumber": 1
         }
       ],
       "notes": "Requirements recorded from public submission; originality, eligibility, safety and Council acceptance are not independently certified. December 2, 2026: Tony announced Ootle transfers and XTM bridging on December 1. The live /napi/version endpoint reports commit 6a342a79885a8b5564cd3fd1d4c605d88c988e07, whose documentation configures Ootle mainnet through indexer-a.ootle.tari.com. The landing page still emphasizes Tari L1. Encrypted backup and password are required for recovery; Telegram/email login alone cannot restore Tari keys. XTM burns are irreversible and require 785 L1 confirmations (about 26 hours). This is a genuine documentation walkthrough of that deployed revision, not wallet or transaction testing.",

@@ -1,6 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {contestRegistry,contestCreators,withContestEntries} from '../contestEntries.mjs';
+import {previewFor} from '../previews.mjs';
+
+test('Outruna uses the creator description and Tari L1 screenshot', () => {
+ const [outruna] = withContestEntries([{id:'tari-ootle:app:outruna',summary:'Old description',preview:{video:'/previews/old.mp4'}}]);
+ assert.match(outruna.summary, /^Hey Tari community!/);
+ assert.match(outruna.summary, /built-in Tari L1 faucet/);
+ assert.equal(previewFor(outruna).image, '/previews/outruna-tari-l1.poster.png');
+ assert.equal(previewFor(outruna).video, null);
+});
 test('all fourteen reviewed submissions have unique profiles and attributed creators',()=>{
  assert.equal(contestRegistry.entries.length,14);
  assert.equal(contestRegistry.streamPostIds.length,contestRegistry.totalPosts);
@@ -27,7 +36,7 @@ test('late entries keep distinct submissions, shared creators and follow-up prov
  assert.equal(new Set(contestCreators.map(creator => creator.id)).size, contestCreators.length);
  assert.deepEqual(records.find(record => record.contest.slug === 'wunschswap').contest.updates.map(update => update.postNumber), [23, 26, 34, 38]);
  assert.deepEqual(records.find(record => record.contest.slug === 'ootle-surveys').contest.updates.map(update => update.postNumber), [22, 28]);
- assert.equal(records.find(record => record.contest.slug === 'outruna').network, 'Tari Mainnet and EVM (submission-reported)');
+ assert.equal(records.find(record => record.contest.slug === 'outruna').network, 'Ootle mainnet (TARI) · Tari L1 mainnet (XTM)');
  assert.match(records.find(record => record.contest.slug === 'threshold-bounties').contest.notes, /historical proof archive/);
 });
 

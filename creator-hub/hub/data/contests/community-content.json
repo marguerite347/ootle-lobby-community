@@ -70,13 +70,16 @@
     {
       "id": "tari-ootle:app:outruna",
       "title": "Outruna",
-      "summary": "Multi-network wallet with Tari Mainnet support and locally held Tari keys.",
+      "summary": "Hey Tari community! Outruna supports Tari L1 (XTM) and Ootle L2 (TARI). Send and receive on both networks, or bridge XTM to Ootle from the same wallet. Outruna has a built-in Tari L1 faucet, so newcomers can get a little XTM and try their first transaction right from the wallet.\n\n🔒 How Tari L1 security works: Think of it like a safe with a window. You can check your balance and history while spending stays locked. When you approve a send, Outruna briefly unlocks your spending key, signs the transaction in your browser, and locks it again. Only the signed transaction leaves your browser. Your backup is encrypted and password protected. To restore it, you need both the file and its password.\n\n🔄 EVM and fiat: Outruna also supports Ethereum, Base, Polygon, Optimism, Avalanche, and Arbitrum, with swaps for supported EVM tokens and fiat exchange through Peer.xyz where available.\n\nTry Outruna on the web or in Telegram.\n\nFollow outruna_wallet on X for Tari L1, Ootle L2, and built-in faucet updates.",
       "technologies": [
         {
-          "label": "Tari L1 WASM",
-          "sourceUrl": "https://github.com/solvetony/outruna/blob/bf5726e083b9011801b22214233b788f57d30bd0/package.json"
+          "label": "Tari L1 · Ootle SDK",
+          "sourceUrl": "https://github.com/solvetony/outruna/blob/6a342a79885a8b5564cd3fd1d4c605d88c988e07/docs/tari.md"
         }
-      ]
+      ],
+      "cardSummary": "Send and receive Tari L1 XTM and Ootle L2 TARI, bridge XTM to Ootle, and try Tari L1 with the built-in faucet.",
+      "cardStatus": "Wallet · Backup required · Irreversible XTM burns",
+      "reviewNote": "December 2, 2026: Tony announced Ootle transfers and XTM bridging on December 1. The live /napi/version endpoint reports commit 6a342a79885a8b5564cd3fd1d4c605d88c988e07, whose documentation configures Ootle mainnet through indexer-a.ootle.tari.com. The landing page still emphasizes Tari L1. Encrypted backup and password are required for recovery; Telegram/email login alone cannot restore Tari keys. XTM burns are irreversible and require 785 L1 confirmations (about 26 hours). This is a genuine documentation walkthrough of that deployed revision, not wallet or transaction testing."
     },
     {
       "id": "tari-ootle:app:private-ballot",

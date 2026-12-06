@@ -104,6 +104,7 @@
 .card-details[open] summary::after{content:'−'}
 .card-details summary:focus-visible{outline:2px solid var(--season-lime,#cced00);outline-offset:2px}
 .card-details p{font-size:.875rem;line-height:1.6;margin:.5rem 0}
+.project-card-details-content > p:first-child{white-space:pre-line}
 .card-details .project-technology{position:static;padding:.5rem 0;background:none;border-radius:0}
 .card-details .contest-project-actions{margin:0;gap:0 1rem}
 .card-details .community-media-caption{margin:0;font-size:.875rem}
