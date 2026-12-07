@@ -1,0 +1,42 @@
+{
+  "slug": "owlswap",
+  "title": "OwlSwap",
+  "creator": "OwlSwapDEX",
+  "summary": "December 6, 2026: OwlSwapDEX announced a route from Tari L1 XTM through the Tari bridge to Ethereum wXTM and then USDT. The public site text describes its Tari bridge and wallet-signed swaps. Route execution, quotes, fees, custody and security are creator claims, not transaction tests. This is a Tari L1 and Ethereum resource; it does not establish Ootle support. Wallet approvals and transactions spend real funds. No public source repository or license was established from these sources. The recording is a genuine walkthrough of the creator announcement with scripts and downloads disabled; no wallet was connected.",
+  "sourceUrl": "https://community.tari.com/t/844/1",
+  "sourceLabel": "Original post",
+  "publishedAt": "2026-12-04T21:15:00.297Z",
+  "publicationLabel": "Shared by creator",
+  "publicationBasis": "Date of the team’s public announcement.",
+  "publicationUrl": "https://community.tari.com/t/844/1",
+  "ecosystem": "tari",
+  "technologies": [
+    {
+      "label": "Tari L1 · Ethereum",
+      "sourceUrl": "https://community.tari.com/t/844/1"
+    }
+  ],
+  "forum": {
+    "url": "https://community.tari.com/t/844/1",
+    "topicId": 844,
+    "postNumber": 1,
+    "scope": "replies"
+  },
+  "resourceIds": [
+    "tari:component:owlswap"
+  ],
+  "section": "community",
+  "media": {
+    "image": "/previews/community/resource-owlswap-20261206.jpg",
+    "video": "/previews/community/resource-owlswap-20261206.mp4",
+    "label": "Announcement",
+    "sourceUrl": "https://community.tari.com/t/844/1",
+    "capturedAt": "2026-12-06T14:40:19.583Z",
+    "reviewedAt": "2026-12-06T14:41:06.440008+00:00",
+    "sha256": "0a93d14df9d0fe5dcdb85f1b1b8608d23b24f2f3d5ffaad50b36ff3c735d5362"
+  },
+  "demoUrl": "https://owlswap.app",
+  "cardSummary": "Explore an XTM-to-USDT route combining the Tari bridge to Ethereum with token swaps from a connected wallet.",
+  "cardStatus": "Tari L1 · Wallet required · Transactions spend funds",
+  "repoUrl": null
+}
