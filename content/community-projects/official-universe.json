@@ -2,7 +2,7 @@
   "slug": "official-universe",
   "title": "Tari Universe",
   "creator": "Tari project",
-  "summary": "Official desktop mining application and companion wallet. Release v1.6.20, published October 29, 2026, fixes non-text payment IDs and bundles Minotari v0.5.2. The release says oversized payment IDs are refused before reserving funds and history reflects the ID actually sent. v1.6.18 introduced the embedded wallet and Ootle Esmeralda testnet wallet; its NVIDIA TARI Miner integration supports one GPU, and Linux Flatpak requires manual updates. November 2 review covered the public README and complete v1.6.18\u2013v1.6.20 release notes. The recording is an announcement walkthrough of v1.6.20, not a demonstrated wallet or mining session. Earlier source footage and official social announcements are retained in the discovery trail.",
+  "summary": "Official desktop mining application and companion wallet. Current stable v1.6.23, published November 10, 2026, bundles L2 wallet 0.54.0 from tari-ootle v0.52.0 and adds a local claim-fee cap. The v1.6.21 release introduced MainNet Ootle wallet support with per-network indexers, AMD miner-device detection, Minotari v0.6.0, payment-ID validation and PIN/binary-check protections; v1.6.22 improved wallet startup and Windows GPU firewall handling. These are release-note claims, not wallet or mining tests. Linux is community-supported; Flatpak updates remain manual. The December 7 recording shows the v1.6.23 release announcement with scripts and downloads disabled. December 7, 2026: the Minotari team announced bridge maintenance starting this afternoon UTC, expected to last no longer than 48 hours. It says new transactions will not be accepted during maintenance and earlier submissions will be completed. The notice does not give an exact start time or confirm that the bridge is already offline; follow the linked organizer thread for reopening.",
   "sourceUrl": "https://bsky.app/profile/tariproject.bsky.social/post/3mxehm2upov22",
   "sourceLabel": "Official sharing post",
   "repoUrl": "https://github.com/tari-project/universe",
@@ -27,15 +27,21 @@
   ],
   "section": "official",
   "media": {
-    "image": "/previews/community/resource-official-universe-20261102-3547274cd7.jpg",
-    "video": "/previews/community/resource-official-universe-20261102-3547274cd7.mp4",
+    "image": "/previews/community/resource-official-universe-20261207.jpg",
+    "video": "/previews/community/resource-official-universe-20261207.mp4",
     "label": "Announcement",
-    "sourceUrl": "https://github.com/tari-project/universe/releases/tag/v1.6.20",
-    "capturedAt": "2026-11-02T19:20:58.092Z",
-    "reviewedAt": "2026-11-02T19:23:53.139283+00:00",
-    "sha256": "3547274cd7c2cc9a632556e51b0bc9becd8397bfec46836f92b64e8c0ded7bcc"
+    "sourceUrl": "https://github.com/tari-project/universe/releases/tag/v1.6.23",
+    "capturedAt": "2026-12-07T14:05:58.111Z",
+    "reviewedAt": "2026-12-07T14:07:08.388819+00:00",
+    "sha256": "de07493735ac42acf0282c3323048f64edcbbfc805ce122632e673e4ca1b1432"
   },
   "officialSource": "https://tari.com/downloads",
   "cardSummary": "Mine Tari on your desktop with a visual interface, integrated wallet and Ootle balance view.",
-  "cardStatus": "Desktop app \u00b7 Ootle wallet: testnet"
+  "cardStatus": "Desktop app · Bridge maintenance announced Dec 7",
+  "discussionLinks": [
+    {
+      "url": "https://community.tari.com/t/853/1",
+      "platform": "Bridge maintenance"
+    }
+  ]
 }
