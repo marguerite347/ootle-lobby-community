@@ -368,12 +368,6 @@
       "license": "MIT",
       "updates": [
         {
-          "publishedAt": "2026-12-06T09:17:42Z",
-          "summary": "Creator announced Ootle L2 support improvements and created separate thread in Project category.",
-          "url": "https://community.tari.com/t/outruna-an-xtm-and-tari-wallet-with-a-built-in-l1-faucet/849",
-          "postNumber": 3
-        },
-        {
           "publishedAt": "2026-12-01T19:20:32Z",
           "summary": "Creator announced Ootle L2 transfers and XTM bridging.",
           "url": "https://community.tari.com/t/tari-faucet-xtm-mainnet/394/2",
