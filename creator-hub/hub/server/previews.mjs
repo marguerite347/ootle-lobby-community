@@ -76,6 +76,7 @@ export function watchPreviews() {
 // automatically captured webpage previews in the gallery.
 // Catalog covers match stable IDs; source images remain the fallback.
 export function previewFor(r) {
+  if (r?.contest?.preview) return r.contest.preview;
   if (!r || r.preview?.video) return r?.preview || null;
   const match = r.type === 'app' ? [r.demoUrl,r.sourceUrl,r.repoUrl].map(canonicalUrl).filter(Boolean).map(c=>byUrl.get(c)).find(Boolean) || bySlug.get(slugify(r.title)) : null;
   return byId.get(r.id) || (match?.video ? match : null) || r.preview || match || null;

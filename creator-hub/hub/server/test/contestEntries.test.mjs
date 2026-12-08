@@ -1,6 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {contestRegistry,contestCreators,withContestEntries} from '../contestEntries.mjs';
+import {previewFor} from '../previews.mjs';
+
+test('Outruna uses the creator description and Tari L1 screenshot', () => {
+ const [outruna] = withContestEntries([{id:'tari-ootle:app:outruna',summary:'Old description',preview:{video:'/previews/old.mp4'}}]);
+ assert.match(outruna.summary, /^Hey Tari community!/);
+ assert.match(outruna.summary, /built-in Tari L1 faucet/);
+ assert.equal(previewFor(outruna).image, '/previews/outruna-tari-l1.poster.png');
+ assert.equal(previewFor(outruna).video, null);
+});
 test('all fourteen reviewed submissions have unique profiles and attributed creators',()=>{
  assert.equal(contestRegistry.entries.length,14);
  assert.equal(contestRegistry.streamPostIds.length,contestRegistry.totalPosts);

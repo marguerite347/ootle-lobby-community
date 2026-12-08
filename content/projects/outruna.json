@@ -1,14 +1,14 @@
 {
   "id": "tari-ootle:app:outruna",
   "title": "Outruna",
-  "summary": "Manage Ootle TARI and Tari L1 XTM in a multi-network wallet with locally held recovery keys.",
+  "summary": "Hey Tari community! Outruna supports Tari L1 (XTM) and Ootle L2 (TARI). Send and receive on both networks, or bridge XTM to Ootle from the same wallet. Outruna has a built-in Tari L1 faucet, so newcomers can get a little XTM and try their first transaction right from the wallet.\n\n🔒 How Tari L1 security works: Think of it like a safe with a window. You can check your balance and history while spending stays locked. When you approve a send, Outruna briefly unlocks your spending key, signs the transaction in your browser, and locks it again. Only the signed transaction leaves your browser. Your backup is encrypted and password protected. To restore it, you need both the file and its password.\n\n🔄 EVM and fiat: Outruna also supports Ethereum, Base, Polygon, Optimism, Avalanche, and Arbitrum, with swaps for supported EVM tokens and fiat exchange through Peer.xyz where available.\n\nTry Outruna on the web or in Telegram.\n\nFollow outruna_wallet on X for Tari L1, Ootle L2, and built-in faucet updates.",
   "technologies": [
     {
       "label": "Tari L1 · Ootle SDK",
       "sourceUrl": "https://github.com/solvetony/outruna/blob/ddc88a2e98b2462046a5295461edf46733534c8e/docs/tari.md"
     }
   ],
-  "cardSummary": "Manage Ootle TARI and Tari L1 XTM in a multi-network wallet with locally held recovery keys.",
+  "cardSummary": "Send and receive Tari L1 XTM and Ootle L2 TARI, bridge XTM to Ootle, and try Tari L1 with the built-in faucet.",
   "cardStatus": "Wallet · Backup required · Irreversible XTM burns",
   "reviewNote": "December 6, 2026: Tony announced a built-in Tari L1 faucet alongside the existing XTM and TARI wallet. The live /napi/version endpoint identifies ddc88a2e98b2462046a5295461edf46733534c8e, whose docs/tari.md configures Ootle mainnet at indexer-a.ootle.tari.com. The landing page still emphasizes L1. The faucet is a creator-announced feature; no claim or wallet transaction was performed. Encrypted backup and password are required for recovery; login alone cannot restore Tari keys. XTM burns are irreversible and require 785 L1 confirmations (about 26 hours). The retained December 2 clip is a documentation walkthrough of the earlier deployed revision, not a demonstration of the new faucet."
 }

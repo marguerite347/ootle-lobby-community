@@ -353,6 +353,12 @@
       "repoUrl": "https://github.com/solvetony/outruna",
       "demoUrl": "https://outruna.top",
       "summary": "Manage Ootle TARI and Tari L1 XTM in a multi-network wallet with locally held recovery keys.",
+      "useReviewedDescription": true,
+      "preview": {
+        "image": "/previews/outruna-tari-l1.poster.png",
+        "video": null,
+        "source": "Tari L1 wallet screenshot from the creator’s Tari Community post"
+      },
       "postNumber": 24,
       "postId": 1611,
       "sourceUrl": "https://community.tari.com/t/september-contest-thread/324/24",
