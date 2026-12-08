@@ -2,7 +2,7 @@
   "slug": "owlswap",
   "title": "OwlSwap",
   "creator": "OwlSwapDEX",
-  "summary": "December 6, 2026: OwlSwapDEX announced a route from Tari L1 XTM through the Tari bridge to Ethereum wXTM and then USDT. The public site text describes its Tari bridge and wallet-signed swaps. Route execution, quotes, fees, custody and security are creator claims, not transaction tests. This is a Tari L1 and Ethereum resource; it does not establish Ootle support. Wallet approvals and transactions spend real funds. No public source repository or license was established from these sources. The recording is a genuine walkthrough of the creator announcement with scripts and downloads disabled; no wallet was connected.",
+  "summary": "December 6, 2026: OwlSwapDEX announced a route from Tari L1 XTM through the Tari bridge to Ethereum wXTM and then USDT. The public site text describes its Tari bridge and wallet-signed swaps. Route execution, quotes, fees, custody and security are creator claims, not transaction tests. This is a Tari L1 and Ethereum resource; it does not establish Ootle support. Wallet approvals and transactions spend real funds. No public source repository or license was established from these sources. The recording is a genuine walkthrough of the creator announcement with scripts and downloads disabled; no wallet was connected. December 7, 2026: the Minotari team announced bridge maintenance starting this afternoon UTC, expected to last no longer than 48 hours. It says new transactions will not be accepted during maintenance and earlier submissions will be completed. The notice does not give an exact start time or confirm that the bridge is already offline; follow the linked organizer thread for reopening. The notice concerns the Minotari bridge; it does not establish that all OwlSwap services are unavailable.",
   "sourceUrl": "https://community.tari.com/t/844/1",
   "sourceLabel": "Original post",
   "publishedAt": "2026-12-04T21:15:00.297Z",
@@ -37,6 +37,12 @@
   },
   "demoUrl": "https://owlswap.app",
   "cardSummary": "Explore an XTM-to-USDT route combining the Tari bridge to Ethereum with token swaps from a connected wallet.",
-  "cardStatus": "Tari L1 · Wallet required · Transactions spend funds",
-  "repoUrl": null
+  "cardStatus": "Tari L1 · Bridge notice Dec 7 · Wallet required · Real funds",
+  "repoUrl": null,
+  "discussionLinks": [
+    {
+      "url": "https://community.tari.com/t/853/1",
+      "platform": "Bridge maintenance"
+    }
+  ]
 }
