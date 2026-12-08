@@ -23,9 +23,9 @@
       "ref": "tari-ootle:integration:veil",
       "state": "both",
       "testnetUrl": "https://testnet-explorer.tari.mw/",
-      "checkedAt": "2026-11-30T14:56:56.114772+00:00",
+      "checkedAt": "2026-12-08T14:37:12.015942+00:00",
       "evidenceUrl": "https://explorer.tari.mw/",
-      "evidence": "November 30 read-only server text shows Ootle L2 epoch 39764 and 60516 receipts. The Campaign template remains readable at epoch 38471 with 14 functions. The separate testnet explorer is reachable and links to mainnet; its recent-transaction list was not returned by the reader. No wallet action was performed.",
+      "evidence": "December 8 server-side source reads show the Ootle L2 explorer at epoch 40329 with 91646 receipts and recent transactions. The Campaign template remains readable at epoch 38471 with 14 functions. The separate testnet explorer identifies its public indexer and links back to mainnet; no recent testnet transaction list was returned. No wallet action was performed.",
       "showcase": {
         "url": "https://explorer.tari.mw/",
         "label": "Confirmed mainnet \u00b7 Explorer",
@@ -34,13 +34,18 @@
       "mainnetUrl": "https://explorer.tari.mw/",
       "deploymentEvidence": {
         "url": "https://explorer.tari.mw/template/fea387ae896b72b9be93426ffa34da7498336f81c023fc2a65e556cfc13fba75",
-        "observedAt": "2026-11-30T14:56:56.114772+00:00",
-        "detail": "November 30 read-only server text shows Ootle L2 epoch 39764 and 60516 receipts. The Campaign template remains readable at epoch 38471 with 14 functions. The separate testnet explorer is reachable and links to mainnet; its recent-transaction list was not returned by the reader. No wallet action was performed.",
+        "observedAt": "2026-12-08T14:37:12.015942+00:00",
+        "detail": "December 8 server-side source reads show the Ootle L2 explorer at epoch 40329 with 91646 receipts and recent transactions. The Campaign template remains readable at epoch 38471 with 14 functions. The separate testnet explorer identifies its public indexer and links back to mainnet; no recent testnet transaction list was returned. No wallet action was performed.",
         "history": [
           {
             "url": "https://explorer.tari.mw/template/fea387ae896b72b9be93426ffa34da7498336f81c023fc2a65e556cfc13fba75",
             "observedAt": "2026-11-28T15:13:08.134862+00:00",
             "detail": "November 28: current server-extracted explorer shows Ootle L2 epoch 39626 and 59685 receipts. The Campaign template remains readable at epoch 38471 with 14 functions. The separate testnet explorer page is reachable and links back to mainnet, but no fresh testnet transaction list was returned by the reader. No wallet actions were performed."
+          },
+          {
+            "url": "https://explorer.tari.mw/template/fea387ae896b72b9be93426ffa34da7498336f81c023fc2a65e556cfc13fba75",
+            "observedAt": "2026-11-30T14:56:56.114772+00:00",
+            "detail": "November 30 read-only server text shows Ootle L2 epoch 39764 and 60516 receipts. The Campaign template remains readable at epoch 38471 with 14 functions. The separate testnet explorer is reachable and links to mainnet; its recent-transaction list was not returned by the reader. No wallet action was performed."
           }
         ]
       }
@@ -105,9 +110,9 @@
     {
       "ref": "community:skydrop",
       "state": "mainnet",
-      "checkedAt": "2026-11-30T14:56:56.114772+00:00",
+      "checkedAt": "2026-12-08T14:37:12.015942+00:00",
       "evidenceUrl": "https://github.com/chironbuilds/skydrop/blob/bb4aa3c70a6844ea30376e50138f760e94f7641a/web/src/config.ts",
-      "evidence": "November 30 public landing text is readable and the network endpoint identifies mainnet. Current Veil Escrow data reports version 18, revealed holdings of 247 TARI and 100.682832 TARI, and deposit/withdraw activity. Recipient gift collection was not independently tested.",
+      "evidence": "December 8 landing text and the network endpoint identify the current mainnet service. Veil serves the matching Escrow component at version 18, with revealed holdings of 247 TARI and 100.682832 TARI plus deposit and withdrawal activity. Recipient collection was not independently tested.",
       "showcase": {
         "url": "https://skydrop.tari.mw/",
         "label": "Confirmed mainnet \u00b7 Deposits",
@@ -116,8 +121,8 @@
       "mainnetUrl": "https://skydrop.tari.mw/",
       "deploymentEvidence": {
         "url": "https://explorer.tari.mw/substate/component_b51d366c73d397f5c094039db95de00423a123af998d46d5a5f6a88fe69b14c5",
-        "observedAt": "2026-11-30T14:56:56.114772+00:00",
-        "detail": "November 30 public landing text is readable and the network endpoint identifies mainnet. Current Veil Escrow data reports version 18, revealed holdings of 247 TARI and 100.682832 TARI, and deposit/withdraw activity. Recipient gift collection was not independently tested.",
+        "observedAt": "2026-12-08T14:37:12.015942+00:00",
+        "detail": "December 8 landing text and the network endpoint identify the current mainnet service. Veil serves the matching Escrow component at version 18, with revealed holdings of 247 TARI and 100.682832 TARI plus deposit and withdrawal activity. Recipient collection was not independently tested.",
         "history": [
           {
             "url": "https://explorer.tari.mw/tx/e96fb795d238adea62244fabe71c6af0993f2d1dc1108d5b90d53cc149bda119",
@@ -128,6 +133,11 @@
             "url": "https://explorer.tari.mw/substate/component_b51d366c73d397f5c094039db95de00423a123af998d46d5a5f6a88fe69b14c5",
             "observedAt": "2026-11-28T15:13:08.134862+00:00",
             "detail": "November 28: the public landing text is readable and the network endpoint identifies mainnet. Current Veil Escrow data reports version 18, revealed holdings of 247 TARI and 100.682832 TARI, and deposit/withdraw activity. The repository revision is unchanged from the previously reviewed creator configuration. Recipient gift collection was not independently tested."
+          },
+          {
+            "url": "https://explorer.tari.mw/substate/component_b51d366c73d397f5c094039db95de00423a123af998d46d5a5f6a88fe69b14c5",
+            "observedAt": "2026-11-30T14:56:56.114772+00:00",
+            "detail": "November 30 public landing text is readable and the network endpoint identifies mainnet. Current Veil Escrow data reports version 18, revealed holdings of 247 TARI and 100.682832 TARI, and deposit/withdraw activity. Recipient gift collection was not independently tested."
           }
         ]
       }
@@ -220,19 +230,24 @@
       "ref": "tari-ootle:learn:atproto-identity",
       "state": "both",
       "testnetUrl": "https://testnet-atproto.tari.mw/",
-      "checkedAt": "2026-11-30T14:56:56.114772+00:00",
+      "checkedAt": "2026-12-08T14:37:12.015942+00:00",
       "evidenceUrl": "https://github.com/chironbuilds/skydrop/blob/bb4aa3c70a6844ea30376e50138f760e94f7641a/web-atproto/src/data/deployment.ts",
-      "evidence": "November 30 mainnet landing text and network endpoint identify mainnet; the separate testnet page explicitly identifies Esmeralda. Veil serves the matching Campaign template at epoch 38471 with 14 functions. No funding, claim, payout or wallet action was performed.",
+      "evidence": "December 8 landing text and its network endpoint identify mainnet; the separate testnet endpoint identifies Esmeralda. Veil serves the matching Campaign template at epoch 38471 with 14 functions. No funding, claim, payout or wallet action was performed.",
       "mainnetUrl": "https://atproto.tari.mw/",
       "deploymentEvidence": {
         "url": "https://explorer.tari.mw/template/fea387ae896b72b9be93426ffa34da7498336f81c023fc2a65e556cfc13fba75",
-        "observedAt": "2026-11-30T14:56:56.114772+00:00",
-        "detail": "November 30 mainnet landing text and network endpoint identify mainnet; the separate testnet page explicitly identifies Esmeralda. Veil serves the matching Campaign template at epoch 38471 with 14 functions. No funding, claim, payout or wallet action was performed.",
+        "observedAt": "2026-12-08T14:37:12.015942+00:00",
+        "detail": "December 8 landing text and its network endpoint identify mainnet; the separate testnet endpoint identifies Esmeralda. Veil serves the matching Campaign template at epoch 38471 with 14 functions. No funding, claim, payout or wallet action was performed.",
         "history": [
           {
             "url": "https://explorer.tari.mw/template/fea387ae896b72b9be93426ffa34da7498336f81c023fc2a65e556cfc13fba75",
             "observedAt": "2026-11-28T15:13:08.134862+00:00",
             "detail": "November 28: mainnet landing text and its network endpoint identify mainnet; the separate testnet page explicitly identifies Esmeralda. Veil still serves the matching Campaign template at epoch 38471 with 14 functions. Current repository revision is unchanged from the previously reviewed creator deployment configuration. No funding, claim, payout or wallet action was performed."
+          },
+          {
+            "url": "https://explorer.tari.mw/template/fea387ae896b72b9be93426ffa34da7498336f81c023fc2a65e556cfc13fba75",
+            "observedAt": "2026-11-30T14:56:56.114772+00:00",
+            "detail": "November 30 mainnet landing text and network endpoint identify mainnet; the separate testnet page explicitly identifies Esmeralda. Veil serves the matching Campaign template at epoch 38471 with 14 functions. No funding, claim, payout or wallet action was performed."
           }
         ]
       },
