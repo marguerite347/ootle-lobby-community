@@ -29,6 +29,18 @@ export default function EcosystemResources() {
       </details>
     </article>)}</div>
     {!records.length && <p role="status">No matching resources.</p>}
-    {opportunities.map(item => <aside key={item.id} id={`resource-${item.id}`} className="ecosystem-opportunity">{item.preview && <figure><video controls muted playsInline preload="none" src={item.preview.video} poster={item.preview.image} aria-label={`${item.title} recording`}/></figure>}<h3>{item.title}</h3><p className="card-front-summary">{item.cardSummary}</p><div className="card-front-status"><strong>{item.cardStatus}</strong><span>Announcement</span></div><p className="card-byline">{item.creator ? `${item.creator.name} · ` : ''}{item.publishedAt.slice(0,10)}</p><a href={item.sourceUrl} target="_blank" rel="noreferrer">Original post</a><details className="card-details"><summary>Details</summary><p>{item.summary}</p><p>{item.preview?.source}</p></details></aside>)}
+    {opportunities.map(item => <aside key={item.id} id={`resource-${item.id}`} className="ecosystem-opportunity">
+      {item.preview && <figure><video controls muted playsInline preload="none" src={item.preview.video} poster={item.preview.image} aria-label={`${item.title} recording`}/></figure>}
+      <h3><a href={item.sourceUrl} target="_blank" rel="noreferrer">{item.title}</a></h3>
+      <p className="card-front-summary">{item.cardSummary}</p>
+      <div className="card-front-status"><strong>{item.cardStatus}</strong>{item.preview && <span>{recordingLabel(item.preview.source)}</span>}</div>
+      <p className="card-byline">{item.creator ? `${item.creator.name} · ` : ''}{item.publishedAt.slice(0,10)}</p>
+      <a href={item.discussionLinks?.[0]?.url || item.sourceUrl} target="_blank" rel="noreferrer">Original post</a>
+      <details className="card-details"><summary aria-label={`Details about ${item.title}`}>Details</summary>
+        <p>{item.summary}</p><p>{item.preview?.source}</p>
+        <a href={item.sourceUrl} target="_blank" rel="noreferrer">Source</a>
+        {item.discussionLinks?.map(post => <p key={post.url}><a href={post.url} target="_blank" rel="noreferrer">Discussion · {post.platform}</a></p>)}
+      </details>
+    </aside>)}
   </section>;
 }
