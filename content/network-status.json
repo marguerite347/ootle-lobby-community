@@ -10,7 +10,7 @@
       "evidence": "Two successful mainnet fund calls match the app SapientEscrow component. Live app reads 3.5 of 10 TARI funded. New payout and refund execution were not tested.",
       "showcase": {
         "url": "https://seal-clubber.github.io/ootle-accord/#explore",
-        "label": "Confirmed mainnet \u00b7 Funding",
+        "label": "Confirmed mainnet · Funding",
         "summary": "Fund milestone escrows on Ootle mainnet and inspect the public approvals attached to each agreement."
       },
       "deploymentEvidence": {
@@ -28,7 +28,7 @@
       "evidence": "December 8 server-side source reads show the Ootle L2 explorer at epoch 40329 with 91646 receipts and recent transactions. The Campaign template remains readable at epoch 38471 with 14 functions. The separate testnet explorer identifies its public indexer and links back to mainnet; no recent testnet transaction list was returned. No wallet action was performed.",
       "showcase": {
         "url": "https://explorer.tari.mw/",
-        "label": "Confirmed mainnet \u00b7 Explorer",
+        "label": "Confirmed mainnet · Explorer",
         "summary": "Explore live Ootle mainnet transactions, templates and network activity."
       },
       "mainnetUrl": "https://explorer.tari.mw/",
@@ -58,8 +58,8 @@
       "evidence": "Self-custody wallet for Ootle mainnet and Esmeralda. November 28, 2026: Android 0.11.4 was published today for Android 10 or newer. The creator reports Ootle 0.57 support through Ootle SDK 0.7.0, a fix for new-wallet Home screens retaining a testnet address after switching to mainnet, and a Receive shortcut when Send has no tokens. Chrome version 0.11.3 was last observed November 27; Android and extension versions are tracked separately. The older store overview says testnet-only, while the creator site documents mainnet and Esmeralda switching. Firefox and iOS submissions are not treated as available store releases. Review covered primary release notes and repository text; no package, extension, wallet or transaction was operated. The recording shows the Android 0.11.4 announcement.",
       "showcase": {
         "url": "https://chromewebstore.google.com/detail/tari-ootle-wallet/demkeckolenopkgnfbnpflkpbbdhpgkl",
-        "label": "Mainnet \u00b7 Browser wallet \u00b7 Android release",
-        "summary": "Manage Ootle accounts and app approvals with Sapient\u2019s browser wallet, with a separate Android release now available.",
+        "label": "Mainnet · Browser wallet · Android release",
+        "summary": "Manage Ootle accounts and app approvals with Sapient’s browser wallet, with a separate Android release now available.",
         "actionLabel": "Get latest extension",
         "version": "Chrome Web Store: 0.11.3"
       },
@@ -80,13 +80,13 @@
       "mainnetUrl": "https://signal-desk-ootle.vercel.app/",
       "showcase": {
         "url": "https://signal-desk-ootle.vercel.app/",
-        "label": "Mainnet \u00b7 Sealed calls",
+        "label": "Mainnet · Sealed calls",
         "summary": "Browse sealed crypto calls for Bitcoin, Ethereum and Solana, with public commitments recorded on Ootle mainnet."
       },
       "deploymentEvidence": {
         "url": "https://indexer-a.ootle.tari.com/templates/catalogue?limit=100",
         "observedAt": "2026-12-10T14:37:49.107064+00:00",
-        "detail": "Both official mainnet catalogues contain the creator-configured SignalDesk (65d9bbc9\u2026), SignalForecasts (4e58dcb4\u2026) and SignalFollows (b622b0ad\u2026) template addresses with matching binary hashes. This confirms published mainnet templates, not successful app transactions today."
+        "detail": "Both official mainnet catalogues contain the creator-configured SignalDesk (65d9bbc9…), SignalForecasts (4e58dcb4…) and SignalFollows (b622b0ad…) template addresses with matching binary hashes. This confirms published mainnet templates, not successful app transactions today."
       }
     },
     {
@@ -94,10 +94,10 @@
       "state": "mainnet",
       "checkedAt": "2026-11-25T14:56:20.816465+00:00",
       "evidenceUrl": "https://caravellabs.net/",
-      "evidence": "November 25, 2026: the live Caravel landing page explicitly identifies Ootle mainnet, matching the creator\u2019s November 21 update in topic 276/22. Current README revision 189fb5e describes Nostr messaging and Sapient payments, including Android WalletConnect. The current app does not hold payment keys; the former embedded wallet, on-chain names and trading description is superseded. Desktop Chrome, Brave or Edge is recommended. The README walkthrough was captured with scripts and downloads disabled; no identity, wallet connection, message or payment was created. Separate historical Caravel Faucet, Burn Wallet and Trade templates retain their own network and availability evidence.",
+      "evidence": "November 25, 2026: the live Caravel landing page explicitly identifies Ootle mainnet, matching the creator’s November 21 update in topic 276/22. Current README revision 189fb5e describes Nostr messaging and Sapient payments, including Android WalletConnect. The current app does not hold payment keys; the former embedded wallet, on-chain names and trading description is superseded. Desktop Chrome, Brave or Edge is recommended. The README walkthrough was captured with scripts and downloads disabled; no identity, wallet connection, message or payment was created. Separate historical Caravel Faucet, Burn Wallet and Trade templates retain their own network and availability evidence.",
       "showcase": {
         "url": "https://caravellabs.net/",
-        "label": "Mainnet \u00b7 Web app \u00b7 Desktop browser",
+        "label": "Mainnet · Web app · Desktop browser",
         "summary": "Combine encrypted Nostr conversations and confidential Ootle mainnet payments through Sapient in a browser."
       },
       "mainnetUrl": "https://caravellabs.net/",
@@ -115,7 +115,7 @@
       "evidence": "December 8 landing text and the network endpoint identify the current mainnet service. Veil serves the matching Escrow component at version 18, with revealed holdings of 247 TARI and 100.682832 TARI plus deposit and withdrawal activity. Recipient collection was not independently tested.",
       "showcase": {
         "url": "https://skydrop.tari.mw/",
-        "label": "Confirmed mainnet \u00b7 Deposits",
+        "label": "Confirmed mainnet · Deposits",
         "summary": "Create Tari gift deposits linked to Bluesky accounts and inspect their account bindings on Ootle mainnet."
       },
       "mainnetUrl": "https://skydrop.tari.mw/",
@@ -150,7 +150,7 @@
       "evidence": "November 14 read-only explorer text displays GhostlineChannel, 127.2 KB, publication epoch 38576 and new/settle/settle_batch functions, matching the current creator mainnet source. The archived October testnet demo uses a retired template.",
       "showcase": {
         "url": "https://ghostline-ui.vercel.app/docs/",
-        "label": "Mainnet \u00b7 Linux CLI/MCP \u00b7 1% protocol fee",
+        "label": "Mainnet · Linux CLI/MCP · 1% protocol fee",
         "summary": "Let AI agents pay per API call using cumulative off-chain vouchers and a single channel settlement."
       },
       "mainnetUrl": "https://ghostline-ui.vercel.app/docs/",
@@ -170,7 +170,7 @@
       "testnetUrl": "https://testnet-explorer.tari.mw/template/3f77a82e2eecb1795bc250ce919706519ea8feacc283d25f9e9740edc81b12b3",
       "showcase": {
         "url": "https://explorer.tari.mw/template/968740ec9a0f3d368af2ba48d18af68bbb5c73a30ec582fbf9b00f90cb20ec72",
-        "label": "Mainnet template \u00b7 Testnet",
+        "label": "Mainnet template · Testnet",
         "summary": "Time-lock tokens and inspect public proof pages for release conditions and token issuer powers.",
         "actionLabel": "View template"
       },
@@ -186,10 +186,10 @@
       "state": "unconfirmed",
       "checkedAt": "2026-12-06T15:27:33.211619+00:00",
       "evidenceUrl": "https://grave-robber.netlify.app/",
-      "evidence": "December 6, 2026: Current hosted text describes a catacomb riddle game and claims Ootle mainnet, but also instructs depositing testnet TARI. README at 0d0a3474e407ded34ba7c2ba797d8730553f4f19 describes a sandbox simulator and Sapient wallet flow. The creator-linked November14 receipt 7710a21d4b9f5b047fb270bab38b58ba515a1352dc7957db3ebdd56c61592a23 is a committed mainnet stealth transfer (network byte0), with zero application instructions and events; it does not independently establish the game\u2019s deployment or hashlock behavior. Network classification remains unconfirmed. Wallet actions and deposits may spend funds. MIT source, no published releases. The current clip is a README walkthrough with scripts and downloads disabled. Earlier October sandbox footage remains in the capture history and is not evidence of the current wallet path. No wallet, deposit, claim or third-party code was operated.",
+      "evidence": "December 6, 2026: Current hosted text describes a catacomb riddle game and claims Ootle mainnet, but also instructs depositing testnet TARI. README at 0d0a3474e407ded34ba7c2ba797d8730553f4f19 describes a sandbox simulator and Sapient wallet flow. The creator-linked November14 receipt 7710a21d4b9f5b047fb270bab38b58ba515a1352dc7957db3ebdd56c61592a23 is a committed mainnet stealth transfer (network byte0), with zero application instructions and events; it does not independently establish the game’s deployment or hashlock behavior. Network classification remains unconfirmed. Wallet actions and deposits may spend funds. MIT source, no published releases. The current clip is a README walkthrough with scripts and downloads disabled. Earlier October sandbox footage remains in the capture history and is not evidence of the current wallet path. No wallet, deposit, claim or third-party code was operated.",
       "showcase": {
         "url": "https://grave-robber.netlify.app/",
-        "label": "Browser game \u00b7 Sandbox mode",
+        "label": "Browser game · Sandbox mode",
         "summary": "Explore a catacomb game pairing riddle bounties with a sandbox mode and a Sapient wallet flow."
       }
     },
@@ -202,7 +202,7 @@
       "testnetUrl": "https://tari.staging.arkimals-game.com/",
       "showcase": {
         "url": "https://tari.staging.arkimals-game.com/",
-        "label": "Testnet \u00b7 Collectible game",
+        "label": "Testnet · Collectible game",
         "summary": "Discover secret creatures through encrypted wallet memos, then choose when to reveal and mint them. Sapient required."
       },
       "mainnetPlan": "The current game requires Sapient on Esmeralda testnet."
@@ -216,7 +216,7 @@
       "testnetUrl": "https://testnet.hidebox.app/",
       "showcase": {
         "url": "https://hidebox.app/",
-        "label": "Mainnet beta \u00b7 No refunds \u00b7 Save your key",
+        "label": "Mainnet beta · No refunds · Save your key",
         "summary": "Store encrypted files and share access through links, recipient addresses, paid unlocks and digital shops."
       },
       "mainnetUrl": "https://hidebox.app/",
@@ -253,7 +253,7 @@
       },
       "showcase": {
         "url": "https://atproto.tari.mw/",
-        "label": "Mainnet / Testnet \u00b7 Campaign tools",
+        "label": "Mainnet / Testnet · Campaign tools",
         "summary": "Verify Bluesky identities and signed posts in Ootle contracts, and define rewards for provable social actions."
       }
     },
@@ -279,7 +279,7 @@
       "evidence": "Deployed client has an Esmeralda template and a null mainnet template. No mainnet jar operation verified.",
       "showcase": {
         "url": "https://geiserx.github.io/ootip/",
-        "label": "Testnet \u00b7 Mainnet pending",
+        "label": "Testnet · Mainnet pending",
         "summary": "Create a repository tip jar and split public tips among maintainers on testnet. Mainnet deployment is pending."
       },
       "testnetUrl": "https://geiserx.github.io/ootip/"
@@ -289,16 +289,16 @@
       "state": "mainnet",
       "checkedAt": "2026-11-25T14:56:20.816465+00:00",
       "evidenceUrl": "https://private-ballot-staging.ghostgate.boo/",
-      "evidence": "November 25, 2026: current README revision fa5597f identifies the live hosted staging site and a November 23 mainnet anchor. Trusted text extraction reached its Home page and the official indexer-b durable receipt for transaction 28c789e60e696a4bcfe56a4b9ff3b6b69d4c1d38deebe71273e18a80a2bf01f2; both indexers report mainnet. The creator\u2019s report binds this receipt to the existing V2 template. The separate transaction-result extraction failed, so this review does not independently replay or certify the creator\u2019s full execution verification. Staging is for non-binding pilots only; hosted mode exposes more network metadata than Desktop/Tor. The production hostname is not deployed. The creator reports Sapient qualification; live Tari Universe qualification and a new release-qualified desktop installer remain outstanding. The recording is a README walkthrough, not an election or wallet demonstration.",
+      "evidence": "November 25, 2026: current README revision fa5597f identifies the live hosted staging site and a November 23 mainnet anchor. Trusted text extraction reached its Home page and the official indexer-b durable receipt for transaction 28c789e60e696a4bcfe56a4b9ff3b6b69d4c1d38deebe71273e18a80a2bf01f2; both indexers report mainnet. The creator’s report binds this receipt to the existing V2 template. The separate transaction-result extraction failed, so this review does not independently replay or certify the creator’s full execution verification. Staging is for non-binding pilots only; hosted mode exposes more network metadata than Desktop/Tor. The production hostname is not deployed. The creator reports Sapient qualification; live Tari Universe qualification and a new release-qualified desktop installer remain outstanding. The recording is a README walkthrough, not an election or wallet demonstration.",
       "mainnetUrl": "https://private-ballot-staging.ghostgate.boo/",
       "deploymentEvidence": {
         "url": "https://indexer-b.ootle.tari.com/transaction-receipts/28c789e60e696a4bcfe56a4b9ff3b6b69d4c1d38deebe71273e18a80a2bf01f2",
         "observedAt": "2026-11-25T14:56:20.816465+00:00",
-        "detail": "Live staging Home page and a durable receipt served by the official mainnet indexer corroborate the creator\u2019s V2 anchor report. Current template identity is retained; this is not production-election qualification or independent proof replay."
+        "detail": "Live staging Home page and a durable receipt served by the official mainnet indexer corroborate the creator’s V2 anchor report. Current template identity is retained; this is not production-election qualification or independent proof replay."
       },
       "showcase": {
         "url": "https://private-ballot-staging.ghostgate.boo/",
-        "label": "Mainnet \u00b7 Hosted staging \u00b7 Non-binding pilots",
+        "label": "Mainnet · Hosted staging · Non-binding pilots",
         "summary": "Run non-binding voting pilots in a hosted staging app, with verifiable archives and optional Ootle mainnet anchoring."
       }
     },
@@ -338,18 +338,18 @@
       "state": "both",
       "checkedAt": "2026-11-12T14:26:24.919494+00:00",
       "evidenceUrl": "https://community.tari.com/t/november-bonus-contest-first-to-launch/521/8",
-      "evidence": "Current README documents mainnet and republished Esmeralda deployments. Veil text shows committed mainnet publish and settlement receipts, network byte 0, matching the creator\u2019s auction. This is deployment evidence, not a new auction executed for the listing.",
+      "evidence": "Current README documents mainnet and republished Esmeralda deployments. Veil text shows committed mainnet publish and settlement receipts, network byte 0, matching the creator’s auction. This is deployment evidence, not a new auction executed for the listing.",
       "mainnetUrl": "https://github.com/xB0unty911/sealed-bid-auction#live-on-ootle-mainnet-november-2026",
       "testnetUrl": "https://github.com/xB0unty911/sealed-bid-auction#live-on-the-public-esmeralda-testnet-republished-november-2026-after-the-testnet-reset",
       "deploymentEvidence": {
         "url": "https://explorer.tari.mw/tx/19a30bbd88cfab628b46d3a6e2ebeb4419eb7d2408aa200d7c3b7bfe7c4d237b",
         "observedAt": "2026-11-12T14:26:24.919494+00:00",
-        "detail": "Committed settle call on component f6112421\u2026660dc5ca at 2026-11-12 11:02:28 UTC; network byte 0. AuctionSettled event reports winning_bid 20.000000 and ghost_bonds_locked 1."
+        "detail": "Committed settle call on component f6112421…660dc5ca at 2026-11-12 11:02:28 UTC; network byte 0. AuctionSettled event reports winning_bid 20.000000 and ghost_bonds_locked 1."
       },
       "actionLabel": "Open source",
       "showcase": {
         "url": "https://github.com/xB0unty911/sealed-bid-auction#live-on-ootle-mainnet-november-2026",
-        "label": "Mainnet template \u00b7 Testnet",
+        "label": "Mainnet template · Testnet",
         "summary": "Build sealed-bid auctions with timed reveals and separate claims; unrevealed bids forfeit bonds permanently.",
         "actionLabel": "Open source"
       }
@@ -384,7 +384,7 @@
       },
       "showcase": {
         "url": "https://explorer.tari.mw/template/b18fc1ae9195b569362311b6719896aa84078aedf4cf70a4aba19d516bcc9963",
-        "label": "Mainnet template \u00b7 2,500 TARI launch fee",
+        "label": "Mainnet template · 2,500 TARI launch fee",
         "summary": "Explore fixed-supply token launches that combine immutable issuer rules with epoch-based allocation locks through Ootle Lockbox.",
         "actionLabel": "View template"
       }
@@ -404,7 +404,7 @@
       },
       "showcase": {
         "url": "https://mzee04.github.io/cursed-pumpkin/",
-        "label": "Mainnet / Testnet \u00b7 Bonds at risk",
+        "label": "Mainnet / Testnet · Bonds at risk",
         "summary": "Follow a stealth hot-potato game with sealed guesses, epoch-timed reveals and bonds shared among successful guessers."
       }
     },
@@ -428,7 +428,7 @@
       "state": "mainnet",
       "checkedAt": "2026-11-18T16:03:11.599751+00:00",
       "evidenceUrl": "https://github.com/yeziR4/specter-tari/blob/77bda5ff5ca30dfba570d5652a160dc7ce792a36/evidence/specter-mainnet-deployment/manifest.json",
-      "evidence": "MIT-licensed inspector for selected public Ootle transaction fields and report comparisons. Reviewed November 18, 2026: both official indexers identify themselves as mainnet (network byte 0) and list SpecterReportReceipt at 9b41600aec8aaefb3c66e00567a060cafbb1e51fb4a904074f4faaabff6cb725, epoch 38460. The address, author key and binary hash match the creator\u2019s deployment manifest at revision 77bda5ff5ca30dfba570d5652a160dc7ce792a36. This confirms template publication. The creator\u2019s November 11 proof page separately describes a Sapient-signed report receipt; both current transaction endpoints returned HTTP 404, so that execution was not independently reverified today. MAINNET-RELEASE.md describes an earlier read-only stage; the later contract README and deployment manifest resolve the apparent conflict. Report commitments do not establish report accuracy or anonymity; the signer and transaction link are public. The retained November 14 README recording shows the same source blob reviewed today (21ded36bd75e9680aa032b1f0086499790800b71). It is a dated docs walkthrough, not wallet or contract execution.",
+      "evidence": "MIT-licensed inspector for selected public Ootle transaction fields and report comparisons. Reviewed November 18, 2026: both official indexers identify themselves as mainnet (network byte 0) and list SpecterReportReceipt at 9b41600aec8aaefb3c66e00567a060cafbb1e51fb4a904074f4faaabff6cb725, epoch 38460. The address, author key and binary hash match the creator’s deployment manifest at revision 77bda5ff5ca30dfba570d5652a160dc7ce792a36. This confirms template publication. The creator’s November 11 proof page separately describes a Sapient-signed report receipt; both current transaction endpoints returned HTTP 404, so that execution was not independently reverified today. MAINNET-RELEASE.md describes an earlier read-only stage; the later contract README and deployment manifest resolve the apparent conflict. Report commitments do not establish report accuracy or anonymity; the signer and transaction link are public. The retained November 14 README recording shows the same source blob reviewed today (21ded36bd75e9680aa032b1f0086499790800b71). It is a dated docs walkthrough, not wallet or contract execution.",
       "mainnetUrl": "https://explorer.tari.mw/template/9b41600aec8aaefb3c66e00567a060cafbb1e51fb4a904074f4faaabff6cb725",
       "deploymentEvidence": {
         "url": "https://indexer-a.ootle.tari.com/templates/catalogue?limit=100",
@@ -436,7 +436,7 @@
         "detail": "Both official mainnet catalogues match SpecterReportReceipt address 9b41600aec8aaefb3c66e00567a060cafbb1e51fb4a904074f4faaabff6cb725, author da8b317049487cc2097430891b3d6761c6d693e61bdd7ee3ccc2e0f3c17f222c, binary hash 27c16be6367eabd4b314eeedbb22349bc1be8fba248cac678a68e1971bc3161c and epoch 38460 against the creator deployment manifest. Template publication only."
       },
       "showcase": {
-        "label": "Mainnet template \u00b7 Transaction inspector",
+        "label": "Mainnet template · Transaction inspector",
         "actionLabel": "View template",
         "url": "https://explorer.tari.mw/template/9b41600aec8aaefb3c66e00567a060cafbb1e51fb4a904074f4faaabff6cb725",
         "summary": "Inspect public transaction fields and compare report evidence, with optional report-hash receipts described by the creator."
@@ -511,7 +511,7 @@
       "state": "mainnet",
       "checkedAt": "2026-11-18T14:14:59.581988+00:00",
       "evidenceUrl": "https://community.tari.com/t/november-bonus-contest-first-to-launch/521/17",
-      "evidence": "BSD-3-Clause Rust reconciliation tool and hosted read-only reviewer. It compares approved payments with archived receipts, flags discrepancies and duplicate payments, and exports evidence-linked CSV rows. November 18, 2026: both official Ootle mainnet catalogues list its PublicGrant template at 098accfc8e69ea08ea14e676ad0973fc1ccd6f3d8f677d5bb4cfc144049562b0, epoch 38890, with matching binary hash and author key. This confirms published template code, not an executed grant payment. The creator\u2019s demo distinguishes archived mainnet auction/escrow receipts from local-engine grant samples labeled local_demo. The transaction-proof endpoint returned HTTP 403 in this review; that receipt was not independently verified. The refreshed recording shows the current Chinese-language README and its deployment/sample boundaries. No wallet, signing or template execution was performed.",
+      "evidence": "BSD-3-Clause Rust reconciliation tool and hosted read-only reviewer. It compares approved payments with archived receipts, flags discrepancies and duplicate payments, and exports evidence-linked CSV rows. November 18, 2026: both official Ootle mainnet catalogues list its PublicGrant template at 098accfc8e69ea08ea14e676ad0973fc1ccd6f3d8f677d5bb4cfc144049562b0, epoch 38890, with matching binary hash and author key. This confirms published template code, not an executed grant payment. The creator’s demo distinguishes archived mainnet auction/escrow receipts from local-engine grant samples labeled local_demo. The transaction-proof endpoint returned HTTP 403 in this review; that receipt was not independently verified. The refreshed recording shows the current Chinese-language README and its deployment/sample boundaries. No wallet, signing or template execution was performed.",
       "mainnetUrl": "https://explorer.tari.mw/template/098accfc8e69ea08ea14e676ad0973fc1ccd6f3d8f677d5bb4cfc144049562b0",
       "deploymentEvidence": {
         "url": "https://indexer-a.ootle.tari.com/templates/catalogue?limit=100",
@@ -520,7 +520,7 @@
       },
       "showcase": {
         "url": "https://explorer.tari.mw/template/098accfc8e69ea08ea14e676ad0973fc1ccd6f3d8f677d5bb4cfc144049562b0",
-        "label": "Mainnet template \u00b7 Read-only app",
+        "label": "Mainnet template · Read-only app",
         "summary": "Compare approved payments with archived transaction receipts, flag discrepancies and duplicate entries, and export evidence-linked reconciliation rows.",
         "actionLabel": "View template"
       }
@@ -619,7 +619,7 @@
       },
       "showcase": {
         "url": "https://explorer.tari.mw/template/207a50d20c6bac05cac441fa3560377e92ed493217fbac3147f72405c27b38bb",
-        "label": "Mainnet template \u00b7 Testnet \u00b7 Browser simulation",
+        "label": "Mainnet template · Testnet · Browser simulation",
         "summary": "Explore heartbeat check-ins and beneficiary releases through Ootle mainnet and testnet templates and a walletless simulation."
       }
     },
@@ -628,7 +628,7 @@
       "state": "mainnet",
       "checkedAt": "2026-11-20T14:13:21.060080+00:00",
       "evidenceUrl": "https://explorer.tari.mw/tx/568fae79b3f70690c1434ce9487dd7c12c6a2cb40c547d4a86995d9cd0c785ab",
-      "evidence": "MIT-licensed Ootle vault and read-only proof interface for at-most-once business payments. The contract consumes a job ID together with payment, across fresh transactions and different relayers. November 20, 2026: official mainnet metadata confirms the Semvi template publication, constructor transaction and a committed execute call on the creator\u2019s published vault at 10:24:57 UTC; the retry at 10:25:07 finalized with only its fee intent committed. The creator\u2019s proof describes OperationConsumed and both relayers belong to one demo wallet. This does not establish independent-user adoption or guaranteed delivery. Each vault has a permanent 256-job limit; amounts, recipients and job IDs are public. Refused retries can cost fees, signed intents cannot be revoked before expiry, and losing the payer key prevents recovery. Template library 0.41.0 and engine tooling 0.54.0 are declared in the README.",
+      "evidence": "MIT-licensed Ootle vault and read-only proof interface for at-most-once business payments. The contract consumes a job ID together with payment, across fresh transactions and different relayers. November 20, 2026: official mainnet metadata confirms the Semvi template publication, constructor transaction and a committed execute call on the creator’s published vault at 10:24:57 UTC; the retry at 10:25:07 finalized with only its fee intent committed. The creator’s proof describes OperationConsumed and both relayers belong to one demo wallet. This does not establish independent-user adoption or guaranteed delivery. Each vault has a permanent 256-job limit; amounts, recipients and job IDs are public. Refused retries can cost fees, signed intents cannot be revoked before expiry, and losing the payer key prevents recovery. Template library 0.41.0 and engine tooling 0.54.0 are declared in the README.",
       "mainnetUrl": "https://emmagh1.github.io/semvi/",
       "deploymentEvidence": {
         "url": "https://explorer.tari.mw/tx/568fae79b3f70690c1434ce9487dd7c12c6a2cb40c547d4a86995d9cd0c785ab",
@@ -637,7 +637,7 @@
       },
       "showcase": {
         "url": "https://emmagh1.github.io/semvi/",
-        "label": "Mainnet \u00b7 Public payment records \u00b7 Retry fees",
+        "label": "Mainnet · Public payment records · Retry fees",
         "summary": "Inspect a payment vault that consumes business job IDs once, with public records for checking payments and retries.",
         "actionLabel": "View proof"
       }
@@ -656,7 +656,7 @@
       },
       "showcase": {
         "url": "https://kylne700.github.io/seance/",
-        "label": "Mainnet \u00b7 Privacy education",
+        "label": "Mainnet · Privacy education",
         "summary": "Compare stranger, recipient and auditor views of private Ootle mainnet payments, including the metadata that remains public."
       }
     },
@@ -681,7 +681,7 @@
       },
       "showcase": {
         "url": "https://techkeyy.github.io/ootle-split/",
-        "label": "Mainnet template \u00b7 Fixed recipients",
+        "label": "Mainnet template · Fixed recipients",
         "summary": "Inspect a fixed-share payment splitter with up to 32 recipients, public distributions and immutable recipient settings.",
         "actionLabel": "View project"
       }
@@ -700,7 +700,7 @@
       },
       "showcase": {
         "url": "https://devendurance.github.io/steady/",
-        "label": "Mainnet template \u00b7 Payroll simulation",
+        "label": "Mainnet template · Payroll simulation",
         "summary": "Explore aggregate payroll funding and release records alongside simulated employer and employee views and a public proof page.",
         "actionLabel": "View project"
       }
@@ -710,7 +710,7 @@
       "state": "unconfirmed",
       "checkedAt": "2026-11-22T18:20:20.370790+00:00",
       "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/36",
-      "evidence": "A receipt generator uses the receiver\u2019s wallet export secret; this review did not operate it or acquire any secret. The browser verifier distinguishes chain amount/time evidence from a signed memo. A receipt does not establish the payer, an unspent balance or completion of promised work. Public-node queries expose the queried receipt, and receipts can be linked through the spend public key. The creator\u2019s example is Tari L1 Esmeralda, separate from Ootle. GitHub\u2019s license endpoint returned 404; the README claims MIT."
+      "evidence": "A receipt generator uses the receiver’s wallet export secret; this review did not operate it or acquire any secret. The browser verifier distinguishes chain amount/time evidence from a signed memo. A receipt does not establish the payer, an unspent balance or completion of promised work. Public-node queries expose the queried receipt, and receipts can be linked through the spend public key. The creator’s example is Tari L1 Esmeralda, separate from Ootle. GitHub’s license endpoint returned 404; the README claims MIT."
     },
     {
       "ref": "tari-ootle:component:undibukti",
@@ -772,7 +772,7 @@
       "state": "testnet",
       "checkedAt": "2026-11-27T17:08:04.580595+00:00",
       "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/47",
-      "evidence": "A sender locks a payment with an epoch deadline, secret hash and receiver key, with cancellation before the reveal epoch. The README changed during review: it now reports a November 27 Esmeralda deployment, although older unpublished-status sections remain. Current testnet explorer metadata identifies the published InvisiblePayment template and a committed claim transaction with a PaymentRevealed event for 1,000,000 micro-TARI. The event exposes its amount and receiver, so the creator\u2019s blanket invisibility claim is not adopted. The public demo defaults to simulation; its wallet-connected behavior was not operated.",
+      "evidence": "A sender locks a payment with an epoch deadline, secret hash and receiver key, with cancellation before the reveal epoch. The README changed during review: it now reports a November 27 Esmeralda deployment, although older unpublished-status sections remain. Current testnet explorer metadata identifies the published InvisiblePayment template and a committed claim transaction with a PaymentRevealed event for 1,000,000 micro-TARI. The event exposes its amount and receiver, so the creator’s blanket invisibility claim is not adopted. The public demo defaults to simulation; its wallet-connected behavior was not operated.",
       "testnetUrl": "https://testnet-explorer.tari.mw/tx/06595f82498fc7942314b75e8c36d43d59602d8fa5e3243788019639febf3c93"
     },
     {
@@ -790,7 +790,7 @@
       },
       "showcase": {
         "url": "https://asiri-xi.vercel.app",
-        "label": "Mainnet / Testnet \u00b7 Unrevealed bonds at risk",
+        "label": "Mainnet / Testnet · Unrevealed bonds at risk",
         "summary": "Run buying-circle tenders with sealed bids, locked budgets and delivery escrow, with public mainnet settlement records."
       }
     },
@@ -813,14 +813,14 @@
       "state": "unconfirmed",
       "checkedAt": "2026-11-27T17:26:44.645002+00:00",
       "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/53",
-      "evidence": "Members contribute equal amounts each round, with payouts fixed by joining order and the creator receiving the first pot. An epoch deadline lets anyone settle a default: remove the nonpayer, refund that round\u2019s payers and continue with remaining members. An early recipient can still stop contributing after receiving a pot; the contract does not eliminate this loss. Contribution amounts and payout order are public. No published network deployment is established. Creator-reported engine and simulation parity tests were not rerun. This is distinct from the existing Arisan Circle, Tari Arisan and Ootle Circle projects."
+      "evidence": "Members contribute equal amounts each round, with payouts fixed by joining order and the creator receiving the first pot. An epoch deadline lets anyone settle a default: remove the nonpayer, refund that round’s payers and continue with remaining members. An early recipient can still stop contributing after receiving a pot; the contract does not eliminate this loss. Contribution amounts and payout order are public. No published network deployment is established. Creator-reported engine and simulation parity tests were not rerun. This is distinct from the existing Arisan Circle, Tari Arisan and Ootle Circle projects."
     },
     {
       "ref": "tari-ootle:component:stubmark",
       "state": "testnet",
       "checkedAt": "2026-11-27T17:26:44.645002+00:00",
       "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/54",
-      "evidence": "Transferable ticket NFTs can be refunded by their current holder before the cutoff, or after organizer cancellation. Refunds do not reopen seats. The organizer or authorized staff can check in each ticket once and issue a non-transferable attendance badge; organizer payout waits until the event ends. QR rotation is an off-chain application feature. Current Esmeralda explorer data confirms a committed template publication on November 27 with network byte 38 and a 2.29495 tTARI fee. Individual check-in receipt reads timed out or returned empty content, so the creator\u2019s complete event-cycle claims are not independently established here. Creator-reported engine tests were not rerun. The linked demo is a walletless simulation; mainnet fee figures in the README are estimates, not measurements.",
+      "evidence": "Transferable ticket NFTs can be refunded by their current holder before the cutoff, or after organizer cancellation. Refunds do not reopen seats. The organizer or authorized staff can check in each ticket once and issue a non-transferable attendance badge; organizer payout waits until the event ends. QR rotation is an off-chain application feature. Current Esmeralda explorer data confirms a committed template publication on November 27 with network byte 38 and a 2.29495 tTARI fee. Individual check-in receipt reads timed out or returned empty content, so the creator’s complete event-cycle claims are not independently established here. Creator-reported engine tests were not rerun. The linked demo is a walletless simulation; mainnet fee figures in the README are estimates, not measurements.",
       "testnetUrl": "https://testnet-explorer.tari.mw/tx/a4daa677c64833430ccb48e9f2da7a087e68da4b7c3acedccec77bed71f3ab12"
     },
     {
@@ -872,7 +872,7 @@
       },
       "showcase": {
         "url": "https://luxedigitalnest.github.io/ldn-ootle-indexer-check/",
-        "label": "Mainnet / Testnet \u00b7 Read-only diagnostics",
+        "label": "Mainnet / Testnet · Read-only diagnostics",
         "summary": "Compare public Ootle indexer health, readiness and retention windows, then export dated diagnostic observations without connecting a wallet."
       }
     },
@@ -933,7 +933,7 @@
       },
       "showcase": {
         "url": "https://hackid02.github.io/tacita",
-        "label": "Mainnet \u00b7 CLI and web tool",
+        "label": "Mainnet · CLI and web tool",
         "summary": "Prepare grouped confidential bounty or ambassador payouts and compare a complete recipient list against its published fingerprint."
       }
     },
@@ -942,7 +942,7 @@
       "state": "testnet",
       "checkedAt": "2026-12-01T14:19:28.625110+00:00",
       "evidenceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/69",
-      "evidence": "December 1, 2026: The November 27\u201328 README update and current official testnet template supersede the older undeployed note. The indexer returns Bersama with 12 functions. The hosted demo remains a simulation. Threshold approvals govern streams and cancellation; reserves are allocated at proposal time. Amounts are public. Simulated 20-second epochs do not represent network timing. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
+      "evidence": "December 1, 2026: The November 27–28 README update and current official testnet template supersede the older undeployed note. The indexer returns Bersama with 12 functions. The hosted demo remains a simulation. Threshold approvals govern streams and cancellation; reserves are allocated at proposal time. Amounts are public. Simulated 20-second epochs do not represent network timing. MIT source and the original creator submission were reviewed; recorded source context is retained. The recording is a genuine README walkthrough with scripts and downloads disabled. No third-party code, wallet or transaction was operated.",
       "testnetUrl": "https://araupooo.github.io/bersama/"
     },
     {
@@ -974,7 +974,7 @@
       },
       "showcase": {
         "url": "https://verdict-tari.vercel.app/",
-        "label": "Mainnet \u00b7 Arbitration tooling",
+        "label": "Mainnet · Arbitration tooling",
         "summary": "Explore bonded-juror dispute rulings for milestone and payment escrows, with commit-reveal votes and a larger appeal panel."
       }
     },
@@ -999,7 +999,7 @@
       },
       "showcase": {
         "url": "https://frisket.vercel.app",
-        "label": "Mainnet \u00b7 Escrow \u00b7 Transactions spend funds",
+        "label": "Mainnet · Escrow · Transactions spend funds",
         "summary": "Explore commission escrow with sketch payments, encrypted final delivery, deadline refunds and an arbiter-assisted dispute path."
       }
     },
@@ -1011,7 +1011,7 @@
       "evidenceUrl": "https://community.tari.com/t/849/1",
       "evidence": "December 6, 2026: Tony announced a built-in Tari L1 faucet alongside the existing XTM and TARI wallet. The live /napi/version endpoint identifies ddc88a2e98b2462046a5295461edf46733534c8e, whose docs/tari.md configures Ootle mainnet at indexer-a.ootle.tari.com. The landing page still emphasizes L1. The faucet is a creator-announced feature; no claim or wallet transaction was performed. Encrypted backup and password are required for recovery; login alone cannot restore Tari keys. XTM burns are irreversible and require 785 L1 confirmations (about 26 hours). The retained December 2 clip is a documentation walkthrough of the earlier deployed revision, not a demonstration of the new faucet.",
       "showcase": {
-        "label": "Mainnet \u00b7 Backup required \u00b7 Irreversible XTM burns",
+        "label": "Mainnet · Backup required · Irreversible XTM burns",
         "summary": "Manage Ootle TARI and Tari L1 XTM in a multi-network wallet with locally held recovery keys.",
         "url": "https://outruna.top"
       },
@@ -1048,6 +1048,13 @@
       "checkedAt": "2026-12-06T15:19:59.617157+00:00",
       "evidenceUrl": "https://github.com/mcg978/tari-pq-lab/blob/0253c6f47861670610b71ba8d85154b37eb83dc8/docs/FORK_CHANGES.md",
       "evidence": "Source describes an unscheduled migration proposal and research prototypes. No live Ootle deployment is established; excluded from live mainnet and testnet lists."
+    },
+    {
+      "ref": "tari:component:minotari-payment-processor",
+      "state": "unconfirmed",
+      "checkedAt": "2026-12-10T15:57:01.864030+00:00",
+      "evidenceUrl": "https://github.com/tari-project/minotari_payment_processor/blob/826a0f4c6a8b716c5a9c8ab72c0f10ce509950b4/README.md",
+      "evidence": "Official source prototype for Tari L1 payment processing. README explicitly says not production ready and requires payload format4.0.0 with a compatible v5.3.0-pre.3 offline signer. No current Ootle deployment is established; excluded from live Ootle mainnet and testnet lists."
     }
   ]
 }
