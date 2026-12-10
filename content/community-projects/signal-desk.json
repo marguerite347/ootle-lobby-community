@@ -1,9 +1,9 @@
 {
   "slug": "signal-desk",
   "title": "Signal Desk",
-  "summary": "Sealed crypto calls on Ootle mainnet. Three successful seal transactions match the live app component and the BTC, ETH and SOL calls displayed in its public interface. SignalDesk, SignalForecasts and SignalFollows templates are published. Purchases, reveals, settlement and the forecasts/follows workflows were not independently verified. This is a separate project from Signal Vault. No wallet connection or transaction was submitted during the review. The November 11 recording shows its public README and documented call types; it does not demonstrate purchases, reveals or settlement.",
+  "summary": "December 10, 2026: Signal Desk documents sealed calls on Ootle mainnet with an Esmeralda testnet option. Its current source configures SignalDesk, SignalForecasts and SignalFollows mainnet templates; all three addresses and binary hashes match both official mainnet indexer catalogues. The static landing-page extraction still contains testnet and pre-publication placeholder text, so it does not establish the current interactive app state. The three BTC, ETH and SOL seal calls were observed on November 11; their present display was not reverified today. No wallet or transaction was used. The November 11 recording remains a dated README walkthrough, not a demonstration of purchases, reveals or settlement.",
   "cardSummary": "Browse sealed crypto calls with public pairs and horizons, private directions and levels, and records on Ootle mainnet.",
-  "cardStatus": "Mainnet live \u00b7 Sealed calls",
+  "cardStatus": "Mainnet \u00b7 Sealed calls",
   "creator": "OgBoy92",
   "sourceUrl": "https://community.tari.com/t/november-build-contest-thread-mvp/520/6",
   "sourceLabel": "Original post",
