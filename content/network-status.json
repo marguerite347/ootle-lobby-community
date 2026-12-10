@@ -74,19 +74,19 @@
     {
       "ref": "community:signal-desk",
       "state": "mainnet",
-      "checkedAt": "2026-11-11T12:58:55.140605+00:00",
-      "evidenceUrl": "https://explorer.tari.mw/tx/76db72a097bd506d96eb9af187f2f224df15a36bd43fc341a77916648966f9e3",
-      "evidence": "Three committed seal calls match the live mainnet component and the three BTC, ETH and SOL calls displayed in the app. Purchases, reveals, settlement and forecasts/follows workflows remain unverified.",
+      "checkedAt": "2026-12-10T14:37:49.107064+00:00",
+      "evidenceUrl": "https://github.com/ogboy92ii/signal-desk/blob/main/maquettes/chain.js",
+      "evidence": "December 10: current creator source configures the mainnet SignalDesk, SignalForecasts and SignalFollows templates. Their full addresses and binary hashes match both official mainnet indexer catalogues. Static landing text contains testnet/pre-publication placeholders; current interactive behavior was not established. November 11 app observations remain historical.",
       "mainnetUrl": "https://signal-desk-ootle.vercel.app/",
       "showcase": {
         "url": "https://signal-desk-ootle.vercel.app/",
-        "label": "Mainnet live \u00b7 Sealed calls",
+        "label": "Mainnet \u00b7 Sealed calls",
         "summary": "Browse sealed crypto calls for Bitcoin, Ethereum and Solana, with public commitments recorded on Ootle mainnet."
       },
       "deploymentEvidence": {
-        "url": "https://explorer.tari.mw/tx/76db72a097bd506d96eb9af187f2f224df15a36bd43fc341a77916648966f9e3",
-        "observedAt": "2026-11-11T12:58:55.140605+00:00",
-        "detail": "Three committed seal calls match the live mainnet component and the three BTC, ETH and SOL calls displayed in the app. Purchases, reveals, settlement and forecasts/follows workflows remain unverified."
+        "url": "https://indexer-a.ootle.tari.com/templates/catalogue?limit=100",
+        "observedAt": "2026-12-10T14:37:49.107064+00:00",
+        "detail": "Both official mainnet catalogues contain the creator-configured SignalDesk (65d9bbc9\u2026), SignalForecasts (4e58dcb4\u2026) and SignalFollows (b622b0ad\u2026) template addresses with matching binary hashes. This confirms published mainnet templates, not successful app transactions today."
       }
     },
     {
