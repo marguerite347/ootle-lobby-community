@@ -21,7 +21,7 @@
   "dependencies": {
     "@vercel/blob": "2.9.0",
     "express": "4.22.3",
-    "nostr-tools": "2.26.0",
+    "nostr-tools": "2.26.1",
     "pg": "8.23.1"
   },
   "devDependencies": {
