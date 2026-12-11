@@ -6,7 +6,7 @@ import CreatorLeaderboard from '../components/CreatorLeaderboard';
 export default function GameKit() {
   const [preview, setPreview] = useState(0);
   return <div className="game-kit-page">
-    <header className="hero"><span className="release-label">CREATOR TOOLKIT / INTERACTIVE EXAMPLES</span><h1>Make every move<br/><span className="grad">hit different.</span></h1><p className="lede">Reusable presentation pieces from this hub. Try the interactions, then bring them into your own React project. These examples never create rewards or change your project.</p><Link className="btn" to="/create">Back to creating →</Link></header>
+    <header className="hero"><span className="release-label">CREATOR TOOLKIT / INTERACTIVE EXAMPLES</span><h1>Make every move<br/><span className="grad">hit different.</span></h1><p className="lede">Reusable presentation pieces from this hub. Try the interactions, then bring them into your own React project. These examples never create rewards or change your project.</p><Link className="btn" to="/create">Back to creating</Link></header>
     <CreatorEffects/>
     <CreatorPath current={1}/>
     <div className="game-kit-grid">
