@@ -314,9 +314,9 @@
     {
       "ref": "community:ootlebook",
       "state": "testnet",
-      "checkedAt": "2026-11-11T13:16:51.196914+00:00",
-      "evidenceUrl": "https://github.com/alex3000-ai/ootlebook/blob/main/README.md",
-      "evidence": "The current README identifies the deployed project as Esmeralda testnet; mainnet is not established by this source.",
+      "checkedAt": "2026-12-13T14:10:52.787711+00:00",
+      "evidenceUrl": "https://github.com/alex3000-ai/ootlebook/blob/767d5e2adad5f04a653c2fea4ab16664a2005f1a/deployments/esmeralda.json",
+      "evidence": "December 13 creator deployment metadata identifies Esmeralda and the December 12 sealed-guess template 236e82d9. The hosted website/manual still describe the earlier Esmeralda marketplace. Preserve Testnet; no mainnet promotion or transaction test.",
       "testnetUrl": "https://ootlebook.com"
     },
     {
